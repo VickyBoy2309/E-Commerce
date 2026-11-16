@@ -216,6 +216,64 @@ const preBestSell = {
       link: "/beauty/mens-grooming",
     },
   ],
+
+  // Toys & Baby Page - Shop By Age
+  shopByAge: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/01-0-1 years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 0-1 Years",
+      link: "/category/baby-toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/02-1-3 years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 1-3 Years",
+      link: "/category/baby-toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/03-3-4 years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 3-4 Years",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/04-4-6 years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 4-6 Years",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/05-6-12 years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 6-12 Years",
+      link: "/category/toys",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/shopByAge/06-12+ years.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for 12+ Years",
+      link: "/category/toys",
+    },
+  ],
 };
 
 export default preBestSell;

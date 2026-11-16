@@ -2146,6 +2146,359 @@ const topDeals = {
       link: "/category/water-heaters",
     },
   ],
+
+  // Toys & Baby Page - Dazzling Mega Deals
+  dazzlingMegaDeals: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/01-Lego Toys.webp",
+        import.meta.url,
+      ).href,
+      alt: "Lego Toys",
+      link: "/category/toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/02-Baby Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/03-Educational Toys.webp",
+        import.meta.url,
+      ).href,
+      alt: "Educational Toys",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/04-Kids Electric Cars.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Electric Cars",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/05-Baby Skincare.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Skincare",
+      link: "/category/baby-care",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/06-Stationery.webp",
+        import.meta.url,
+      ).href,
+      alt: "Stationery",
+      link: "/category/stationery",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/09-Toys Baby/dazzlingMegaDeals/07-Baby Strollers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Strollers",
+      link: "/category/baby-care",
+    },
+  ],
+
+  // Toys & Baby Page - Mega Price Drop on Brands
+  megaPriceDropOnBrands: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/01-Kids Scooter.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Scooter",
+      link: "/category/toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/02-Baby Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/03-Art & Craft.webp",
+        import.meta.url,
+      ).href,
+      alt: "Art & Craft",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/04-Baby Care.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Care",
+      link: "/category/baby-care",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/05-Premium Pens.webp",
+        import.meta.url,
+      ).href,
+      alt: "Premium Pens",
+      link: "/category/stationery",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/06-Baby Care.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Care",
+      link: "/category/baby-care",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/09-Toys Baby/megaPriceDropOnBrands/07-Cloth Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cloth Diapers",
+      link: "/category/baby-care",
+    },
+  ],
+
+  // Toys & Baby Page - Festive Playhouse Sale
+  festivePlayhouseSale: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/01-Fun games.webp",
+        import.meta.url,
+      ).href,
+      alt: "Fun Games",
+      link: "/category/toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/02-Action figures.webp",
+        import.meta.url,
+      ).href,
+      alt: "Action Figures",
+      link: "/category/toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/03-Soft toys.webp",
+        import.meta.url,
+      ).href,
+      alt: "Soft Toys",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/04-Puzzles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Puzzles",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/05-Toy cars & more.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toy Cars & More",
+      link: "/category/toys",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/06-Tricycles & more.webp",
+        import.meta.url,
+      ).href,
+      alt: "Tricycles & More",
+      link: "/category/toys",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/09-Toys Baby/festivePlayhouseSale/07-Toys for babies.webp",
+        import.meta.url,
+      ).href,
+      alt: "Toys for Babies",
+      link: "/category/baby-care",
+    },
+  ],
+
+  // Sports & Fitness Page - Dazzling Mega Deals
+  sportsDazzlingMegaDeals: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/01-Adult Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Adult Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/02-Treadmills.webp",
+        import.meta.url,
+      ).href,
+      alt: "Treadmills",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/03-Yoga Mats.webp",
+        import.meta.url,
+      ).href,
+      alt: "Yoga Mats",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/04-Camping Tents.webp",
+        import.meta.url,
+      ).href,
+      alt: "Camping Tents",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/05-Skateboards.webp",
+        import.meta.url,
+      ).href,
+      alt: "Skateboards",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/06-Badminton.webp",
+        import.meta.url,
+      ).href,
+      alt: "Badminton",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/07-Kids Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/08-Cricket.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cricket",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/dazzlingMegaDeals/09-Gym Bags.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gym Bags",
+      link: "/category/sports-fitness",
+    },
+  ],
+
+  // Sports & Fitness Page - Meet Your Vibe
+  meetYourVibe: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/01-Adult Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Adult Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/02-Treadmills.webp",
+        import.meta.url,
+      ).href,
+      alt: "Treadmills",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/03-Skateboards.webp",
+        import.meta.url,
+      ).href,
+      alt: "Skateboards",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/04-Fishing Accessories.webp",
+        import.meta.url,
+      ).href,
+      alt: "Fishing Accessories",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/05-Swimming Goggles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Swimming Goggles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/06-Badminton Rackets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Badminton Rackets",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/meetYourVibe/07-Cricket Bats & Balls.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cricket Bats & Balls",
+      link: "/category/sports-fitness",
+    },
+  ],
 };
 
 export default topDeals;

@@ -313,6 +313,64 @@ const featuredBrands = {
       link: "/aqualogica",
     },
   ],
+
+  // Toys & Baby Page - Featured Brands
+  toysBabys: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/01-Huggies Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Huggies Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/02-Himalaya Baby Care.webp",
+        import.meta.url,
+      ).href,
+      alt: "Himalaya Baby Care",
+      link: "/category/baby-care",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/03-Little Angel Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Little Angel Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/04-Cuddles Diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cuddles Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/05-Aveeno Baby Care.webp",
+        import.meta.url,
+      ).href,
+      alt: "Aveeno Baby Care",
+      link: "/category/baby-care",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/featuredBrands/06-Himalaya Baby Combos.webp",
+        import.meta.url,
+      ).href,
+      alt: "Himalaya Baby Combos",
+      link: "/category/baby-care",
+    },
+  ],
 };
 
 export default featuredBrands;

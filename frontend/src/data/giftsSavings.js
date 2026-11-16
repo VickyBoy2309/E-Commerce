@@ -177,6 +177,122 @@ const giftsSavings = {
       link: "/monte-carlo",
     },
   ],
+
+  // Toys & Baby Page - Best Budget Combos
+  bestBudgetCombos: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/01-Pens & Notebooks.webp",
+        import.meta.url,
+      ).href,
+      alt: "Pens & Notebooks",
+      link: "/category/stationery",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/02-Baby Gift Combos.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Gift Combos",
+      link: "/category/baby-care",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/03-Soft Toys.webp",
+        import.meta.url,
+      ).href,
+      alt: "Soft Toys",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/04-Diaper Combo Packs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Diaper Combo Packs",
+      link: "/category/baby-care",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/05-Party Decor.webp",
+        import.meta.url,
+      ).href,
+      alt: "Party Decor",
+      link: "/category/toys",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/bestBudgetCombos/06-Feeding Utensils.webp",
+        import.meta.url,
+      ).href,
+      alt: "Feeding Utensils",
+      link: "/category/baby-care",
+    },
+  ],
+
+  // Sports & Fitness Page - Best Budget Combos
+  sportsBestBudgetCombos: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/01-Home gym combos.webp",
+      import.meta.url,
+    ).href,
+    alt: "Home Gym Combos",
+    link: "/category/sports-fitness",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/02-Premium treadmills.webp",
+      import.meta.url,
+    ).href,
+    alt: "Premium Treadmills",
+    link: "/category/sports-fitness",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/03-Badminton kits.webp",
+      import.meta.url,
+    ).href,
+    alt: "Badminton Kits",
+    link: "/category/sports-fitness",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/04-Dumbbells & more.webp",
+      import.meta.url,
+    ).href,
+    alt: "Dumbbells & More",
+    link: "/category/sports-fitness",
+  },
+  {
+    id: 5,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/05-Yoga mats.webp",
+      import.meta.url,
+    ).href,
+    alt: "Yoga Mats",
+    link: "/category/sports-fitness",
+  },
+  {
+    id: 6,
+    image: new URL(
+      "../assets/images/10-Sports and Fitness/bestBudgetCombos/06-Kids' favorites.webp",
+      import.meta.url,
+    ).href,
+    alt: "Kids' Favorites",
+    link: "/category/sports-fitness",
+  },
+],
 };
 
 export default giftsSavings;

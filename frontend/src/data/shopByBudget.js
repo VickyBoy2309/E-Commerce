@@ -108,6 +108,122 @@ const shopByBudget = {
       alt: "Minimum 80% Off",
     },
   ],
+
+  // Toys & Baby Page - Budget Buys
+  budgetBuys: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/01-99.webp",
+        import.meta.url,
+      ).href,
+      alt: "Products Under ₹99",
+      link: "/category/toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/02-299.webp",
+        import.meta.url,
+      ).href,
+      alt: "Products Under ₹299",
+      link: "/category/toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/03-499.webp",
+        import.meta.url,
+      ).href,
+      alt: "Products Under ₹499",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/04-30 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "30% Off",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/05-50 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "50% Off",
+      link: "/category/toys",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/budgetBuys/06-80 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "80% Off",
+      link: "/category/toys",
+    },
+  ],
+
+  // Sports & Fitness Page - Budget Buys
+  sportsBudgetBuys: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/01-99.webp",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹99",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/02-299.webp",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹299",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/03-499.webp",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹499",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/04-40 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "40% Off",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/05-50 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "50% Off",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/budgetBuys/06-70 off.webp",
+        import.meta.url,
+      ).href,
+      alt: "70% Off",
+      link: "/category/sports-fitness",
+    },
+  ],
 };
 
 export default shopByBudget;

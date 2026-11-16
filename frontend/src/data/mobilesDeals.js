@@ -1999,6 +1999,765 @@ const mobilesDeals = {
       link: "/category/appliances",
     },
   ],
+
+  // Appliances Page - Televisions
+  televisions: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/01-Samsung TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Samsung TV",
+      link: "/product/samsung-tv",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/02-TCL TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "TCL TV",
+      link: "/product/tcl-tv",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/03-LG smart TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "LG Smart TV",
+      link: "/product/lg-smart-tv",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/04-Xiaomi TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Xiaomi TV",
+      link: "/product/xiaomi-tv",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/05-Sony TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sony TV",
+      link: "/product/sony-tv",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/06-Beston TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Beston TV",
+      link: "/product/beston-tv",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/07-Philips TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Philips TV",
+      link: "/product/philips-tv",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/08-Lumio TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Lumio TV",
+      link: "/product/lumio-tv",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/09-Acerpure TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "Acerpure TV",
+      link: "/product/acerpure-tv",
+    },
+    {
+      id: 10,
+      image: new URL(
+        "../assets/images/08-Appliances/televisions/10-VW TV.webp",
+        import.meta.url,
+      ).href,
+      alt: "VW TV",
+      link: "/product/vw-tv",
+    },
+  ],
+
+  // Appliances Page - Washing Machine
+  washingMachines: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/washingMachines/01-TOP Loads.webp",
+        import.meta.url,
+      ).href,
+      alt: "Top Load Washing Machines",
+      link: "/product/top-load-washing-machines",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/washingMachines/02-Semi Automatics.webp",
+        import.meta.url,
+      ).href,
+      alt: "Semi Automatic Washing Machines",
+      link: "/product/semi-automatic-washing-machines",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/washingMachines/03-Washer dryers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Washer Dryers",
+      link: "/product/washer-dryers",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/washingMachines/04-Front Loads.webp",
+        import.meta.url,
+      ).href,
+      alt: "Front Load Washing Machines",
+      link: "/product/front-load-washing-machines",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/washingMachines/05-Dishwashers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dishwashers",
+      link: "/product/dishwashers",
+    },
+  ],
+
+  // Appliances Page - Refrigerators & Oven
+  refrigeratorsAndOven: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/01-Smart Inverter.webp",
+        import.meta.url,
+      ).href,
+      alt: "Smart Inverter",
+      link: "/product/smart-inverter",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/02-Mini fridges.webp",
+        import.meta.url,
+      ).href,
+      alt: "Mini Fridges",
+      link: "/product/mini-fridges",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/03-Bottom mount.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bottom Mount Refrigerators",
+      link: "/product/bottom-mount-refrigerators",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/04-Chest freezers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Chest Freezers",
+      link: "/product/chest-freezers",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/05-Solo ovens.webp",
+        import.meta.url,
+      ).href,
+      alt: "Solo Ovens",
+      link: "/product/solo-ovens",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/06-Premium fridges.webp",
+        import.meta.url,
+      ).href,
+      alt: "Premium Fridges",
+      link: "/product/premium-fridges",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/08-Appliances/refrigeratorsAndOven/07-Latest ovens.webp",
+        import.meta.url,
+      ).href,
+      alt: "Latest Ovens",
+      link: "/product/latest-ovens",
+    },
+  ],
+
+  // Appliances Page - Home Appliances
+  homeAppliances: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/01-Water geysers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Water Geysers",
+      link: "/product/water-geysers",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/02-Fans.webp",
+        import.meta.url,
+      ).href,
+      alt: "Fans",
+      link: "/product/fans",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/03-Ari purifiers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Air Purifiers",
+      link: "/product/air-purifiers",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/04-Vacuum cleaners.webp",
+        import.meta.url,
+      ).href,
+      alt: "Vacuum Cleaners",
+      link: "/product/vacuum-cleaners",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/05-Water purifiers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Water Purifiers",
+      link: "/product/water-purifiers",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/06-Sewing machines.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sewing Machines",
+      link: "/product/sewing-machines",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/07-Irons.webp",
+        import.meta.url,
+      ).href,
+      alt: "Irons",
+      link: "/product/irons",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/08-Appliances/homeAppliances/08-Inverter batteries.webp",
+        import.meta.url,
+      ).href,
+      alt: "Inverter Batteries",
+      link: "/product/inverter-batteries",
+    },
+  ],
+
+  // Appliances Page - Kitchen Appliances
+  kitchenAppliances: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/01-Electric kettles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Electric Kettles",
+      link: "/product/electric-kettles",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/02-Chimneys.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kitchen Chimneys",
+      link: "/product/kitchen-chimneys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/03-Induction cooktop.webp",
+        import.meta.url,
+      ).href,
+      alt: "Induction Cooktops",
+      link: "/product/induction-cooktops",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/04-Electric cookers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Electric Cookers",
+      link: "/product/electric-cookers",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/05-Juicer mixers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Juicer Mixers",
+      link: "/product/juicer-mixers",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/08-Appliances/kitchenAppliances/06-Air fryers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Air Fryers",
+      link: "/product/air-fryers",
+    },
+  ],
+
+  // Appliances Page - Air Conditioners
+  airConditioners: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/08-Appliances/airConditioners/01-Bespoke Ai.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bespoke AI AC",
+      link: "/product/bespoke-ai-ac",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/08-Appliances/airConditioners/02-Smart wi-fi ACs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Smart Wi-Fi ACs",
+      link: "/product/smart-wifi-acs",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/08-Appliances/airConditioners/03-Ton ACs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ton ACs",
+      link: "/product/ton-acs",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/08-Appliances/airConditioners/04-Top 25 ACs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Top 25 ACs",
+      link: "/product/top-25-acs",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/08-Appliances/airConditioners/05-1Ton ACs.webp",
+        import.meta.url,
+      ).href,
+      alt: "1 Ton ACs",
+      link: "/product/1-ton-acs",
+    },
+  ],
+
+  // Toys & Baby Page - Gifts For Your Sibling
+  giftsForYourSibling: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/giftsForYourSibling/01-For babies.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gifts for Babies",
+      link: "/category/baby-care",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/giftsForYourSibling/02-For kids.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gifts for Kids",
+      link: "/category/toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/giftsForYourSibling/03-For her.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gifts for Her",
+      link: "/category/gifts",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/giftsForYourSibling/04-For him.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gifts for Him",
+      link: "/category/gifts",
+    },
+  ],
+
+  // Toys & Baby Page - Save on Pop Culture Picks
+  saveOnPopCulturePicks: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/01-Spiderman.webp",
+        import.meta.url,
+      ).href,
+      alt: "Spiderman",
+      link: "/category/toys",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/02-Motu patlu.webp",
+        import.meta.url,
+      ).href,
+      alt: "Motu Patlu",
+      link: "/category/toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/03-Barbie.webp",
+        import.meta.url,
+      ).href,
+      alt: "Barbie",
+      link: "/category/toys",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/04-Harry Potter.webp",
+        import.meta.url,
+      ).href,
+      alt: "Harry Potter",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/05-Disney princess.webp",
+        import.meta.url,
+      ).href,
+      alt: "Disney Princess",
+      link: "/category/toys",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/06-Batman.webp",
+        import.meta.url,
+      ).href,
+      alt: "Batman",
+      link: "/category/toys",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/09-Toys Baby/saveOnPopCulturePicks/07-Superman.webp",
+        import.meta.url,
+      ).href,
+      alt: "Superman",
+      link: "/category/toys",
+    },
+  ],
+
+  // Toys Baby Page - Special For The Celebration
+  specialForTheCelebration: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/01-Ribbons & Stickers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ribbons & Stickers",
+      link: "/category/party-supplies",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/02-Party Decor.webp",
+        import.meta.url,
+      ).href,
+      alt: "Party Decor",
+      link: "/category/party-supplies",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/03-Greeting Cards.webp",
+        import.meta.url,
+      ).href,
+      alt: "Greeting Cards",
+      link: "/category/greeting-cards",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/04-Carry Bags.webp",
+        import.meta.url,
+      ).href,
+      alt: "Carry Bags",
+      link: "/category/bags",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/05-Gift Wraps.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gift Wraps",
+      link: "/category/gift-wrapping",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/specialForTheCelebration/06-Note Papers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Note Papers",
+      link: "/category/stationery",
+    },
+  ],
+
+  // Toys & Baby Page - Winter Winners
+  winterWinners: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/01-Baby beddings.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Beddings",
+      link: "/category/baby-care",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/02-Dolls.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dolls",
+      link: "/category/toys",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/03-Baby essentials.webp",
+        import.meta.url,
+      ).href,
+      alt: "Baby Essentials",
+      link: "/category/baby-care",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/04-Play & learn.webp",
+        import.meta.url,
+      ).href,
+      alt: "Play & Learn",
+      link: "/category/toys",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/05-Premium diapers.webp",
+        import.meta.url,
+      ).href,
+      alt: "Premium Diapers",
+      link: "/category/baby-care",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/09-Toys Baby/winterWinners/06-Board games.webp",
+        import.meta.url,
+      ).href,
+      alt: "Board Games",
+      link: "/category/toys",
+    },
+  ],
+
+  // Sports & Fitness Page - Grand Brand Dhamaka
+  grandBrandDhamaka: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/01-Kids Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/02-Pull-Up Bars.webp",
+        import.meta.url,
+      ).href,
+      alt: "Pull-Up Bars",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/03-Electric Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Electric Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/04-Football.webp",
+        import.meta.url,
+      ).href,
+      alt: "Football",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/05-Treadmills.webp",
+        import.meta.url,
+      ).href,
+      alt: "Treadmills",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/06-Badminton.webp",
+        import.meta.url,
+      ).href,
+      alt: "Badminton",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/07-Adult Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Adult Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/grandBrandDhamaka/08-Fitness Accessories.webp",
+        import.meta.url,
+      ).href,
+      alt: "Fitness Accessories",
+      link: "/category/sports-fitness",
+    },
+  ],
+
+  // Sports & Fitness Page - Festive Premium Picks
+  festivePremiumPicks: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/01-Treadmills with Fitness Equipment.webp",
+        import.meta.url,
+      ).href,
+      alt: "Treadmills with Fitness Equipment",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/02-Electric Treadmills.webp",
+        import.meta.url,
+      ).href,
+      alt: "Electric Treadmills",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/03-Manual Walking Pads.webp",
+        import.meta.url,
+      ).href,
+      alt: "Manual Walking Pads",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/04-Hero Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Hero Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/05-Mountain Bikes.webp",
+        import.meta.url,
+      ).href,
+      alt: "Mountain Bikes",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/06-Electric Cycles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Electric Cycles",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/festivePremiumPicks/07-Badminton Rackets & Kits.webp",
+        import.meta.url,
+      ).href,
+      alt: "Badminton Rackets & Kits",
+      link: "/category/sports-fitness",
+    },
+  ],
 };
 
 export default mobilesDeals;

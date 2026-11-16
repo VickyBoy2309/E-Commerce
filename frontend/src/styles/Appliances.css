@@ -49,6 +49,30 @@
   display: block;
 }
 
+.appliances-price-drop {
+  width: 100%;
+  max-width: 1300px;
+  margin: 36px auto;
+  box-sizing: border-box;
+}
+
+.bbd-special-banner {
+  display: block;
+  width: 100%;
+  max-width: 1300px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.appliances-televisions-price-drop {
+  margin-top: -35px;
+}
+
+.appliances-price-drop {
+  margin-top: 40px;
+}
+
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */

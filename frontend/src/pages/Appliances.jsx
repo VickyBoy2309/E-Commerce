@@ -19,6 +19,10 @@ import "../styles/Appliances.css";
 import CategoryNav from "../components/layout/CategoryNav.jsx";
 import categoryNav from "../data/categoryNav.js";
 
+import BBDSpecials from "../assets/images/08-Appliances/titleBanner/BBD Special Banner.png";
+
+import AnyToAnyBackground from "../assets/images/08-Appliances/priceDropFestival/Background Banner.png";
+
 export default function Appliances() {
   return (
     <main className="appliances-page">
@@ -43,13 +47,50 @@ export default function Appliances() {
       <TopDeals
         title="Any To Any Exchange"
         products={topDeals.priceDropFestival}
+        backgroundImage={AnyToAnyBackground}
         className="any-to-any-exchange"
       />
 
       <MobilesDeals
         title="Newly Launched!"
         products={mobilesDeals.newlyLaunched}
-        className="price-drop"
+        className="appliances-price-drop"
+      />
+
+      <img
+        src={BBDSpecials}
+        alt="BBD Special Banner"
+        className="bbd-special-banner"
+      />
+      <MobilesDeals
+        title="Televisions"
+        products={mobilesDeals.televisions}
+        className="appliances-televisions-price-drop"
+      />
+      <MobilesDeals
+        title="Washing Machines"
+        products={mobilesDeals.washingMachines}
+        className="appliances-price-drop"
+      />
+      <MobilesDeals
+        title="Refrigerators & Ovens"
+        products={mobilesDeals.refrigeratorsAndOven}
+        className="appliances-price-drop"
+      />
+      <MobilesDeals
+        title="Home Appliances"
+        products={mobilesDeals.homeAppliances}
+        className="appliances-price-drop"
+      />
+      <MobilesDeals
+        title="Kitchen Appliances"
+        products={mobilesDeals.kitchenAppliances}
+        className="appliances-price-drop"
+      />
+      <MobilesDeals
+        title="Air Conditioners"
+        products={mobilesDeals.airConditioners}
+        className="appliances-price-drop"
       />
     </main>
   );

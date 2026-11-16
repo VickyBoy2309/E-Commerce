@@ -22,6 +22,19 @@
   box-sizing: border-box;
 }
 
+.top-main-banner {
+  display: block;
+  width: 100%;
+  max-width: 1300px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+.toy-baby-budget-combos-grid {
+  background-color: #003da6;
+}
+
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */
