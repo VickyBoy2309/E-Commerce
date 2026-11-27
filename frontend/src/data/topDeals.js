@@ -2499,6 +2499,91 @@ const topDeals = {
       link: "/category/sports-fitness",
     },
   ],
+
+  // Accessories Page - Men's Accessories
+  mensAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/01-bags.png",
+        import.meta.url,
+      ).href,
+      alt: "Bags",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/02-wallets.png",
+        import.meta.url,
+      ).href,
+      alt: "Wallets",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/03-belts.png",
+        import.meta.url,
+      ).href,
+      alt: "Belts",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/04-watches.png",
+        import.meta.url,
+      ).href,
+      alt: "Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/05-chains.png",
+        import.meta.url,
+      ).href,
+      alt: "Chains",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/06-bracelets.png",
+        import.meta.url,
+      ).href,
+      alt: "Bracelets",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/07-sunglasses.png",
+        import.meta.url,
+      ).href,
+      alt: "Sunglasses",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/08-caps.png",
+        import.meta.url,
+      ).href,
+      alt: "Caps",
+      link: "/category/accessories",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/03-Accessories/men'sAccessories/09-ties.png",
+        import.meta.url,
+      ).href,
+      alt: "Ties",
+      link: "/category/accessories",
+    },
+  ],
 };
 
 export default topDeals;
