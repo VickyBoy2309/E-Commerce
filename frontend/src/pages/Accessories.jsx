@@ -20,6 +20,8 @@ export default function Accessories() {
       <CategoryNav categories={categoryNav.accessories} />
 
       <TopDeals title="Men's Accessories" products={topDeals.mensAccessories} />
+
+      <TopDeals title="Women's Accessories" products={topDeals.womensAccessories} />
     </main>
   );
 }

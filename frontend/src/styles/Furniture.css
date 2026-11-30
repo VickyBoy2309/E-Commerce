@@ -5,21 +5,41 @@
 .furniture-page {
   width: 100%;
   min-width: 0;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
 /* ========================================
-   FURNITURE PROMOTIONAL SLIDESHOW
+   PROMOTIONAL SLIDESHOW
 ======================================== */
 
 .furniture-page .promo-slider {
   width: calc(100% - 40px);
   max-width: 1300px;
-  min-width: 0;
   margin: 18px auto 24px;
   box-sizing: border-box;
+}
+
+/* Deals On Bulk Orders Banner */
+.main-deals-on-bulk-orders {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-deals-on-bulk-orders .deals-on-bulk-orders {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Top 20 Crazy Deals - Background */
+.furniture-page .furniture-top-crazy-deals {
+  background-color: #ce1622;
 }
 
 /* ========================================

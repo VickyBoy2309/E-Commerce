@@ -2584,6 +2584,296 @@ const topDeals = {
       link: "/category/accessories",
     },
   ],
+
+  // Furniture Page - Best Selling Mattresses
+  bestSellingMattresses: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/bestSellingMattresses/01-Wakefit.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakefit Mattress",
+      link: "/category/mattresses",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/bestSellingMattresses/02-The Sleep Company.webp",
+        import.meta.url,
+      ).href,
+      alt: "The Sleep Company Mattress",
+      link: "/category/mattresses",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/bestSellingMattresses/03-Sleepyhead.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sleepyhead Mattress",
+      link: "/category/mattresses",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/bestSellingMattresses/04-Emma.webp",
+        import.meta.url,
+      ).href,
+      alt: "Emma Mattress",
+      link: "/category/mattresses",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/bestSellingMattresses/05-Kurlon.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kurlon Mattress",
+      link: "/category/mattresses",
+    },
+  ],
+
+  // Furniture Page - Trending Deals on Beds
+  trendingDealsOnBeds: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/trendingDealsOnBeds/01-Nilkamal.webp",
+        import.meta.url,
+      ).href,
+      alt: "Nilkamal",
+      link: "/category/furniture",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/trendingDealsOnBeds/02-Godrej.webp",
+        import.meta.url,
+      ).href,
+      alt: "Godrej",
+      link: "/category/furniture",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/trendingDealsOnBeds/03-Bharat Lifestyle.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bharat Lifestyle",
+      link: "/category/furniture",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/trendingDealsOnBeds/04-Flipkart perfect.webp",
+        import.meta.url,
+      ).href,
+      alt: "Flipkart Perfect",
+      link: "/category/furniture",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/trendingDealsOnBeds/05-Ganpatl arts.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ganpatl Arts",
+      link: "/category/furniture",
+    },
+  ],
+
+  // Furniture Page - Best Deals on Sofas
+  bestDealsOnSofas: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/bestDealsOnSofas/01-Westido.webp",
+        import.meta.url,
+      ).href,
+      alt: "Westido",
+      link: "/category/sofas",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/bestDealsOnSofas/02-Wakesure.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakesure",
+      link: "/category/sofas",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/bestDealsOnSofas/03-Casaliving.webp",
+        import.meta.url,
+      ).href,
+      alt: "Casaliving",
+      link: "/category/sofas",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/bestDealsOnSofas/04-RM Home.webp",
+        import.meta.url,
+      ).href,
+      alt: "RM Home",
+      link: "/category/sofas",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/bestDealsOnSofas/05-Wakefit.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakefit",
+      link: "/category/sofas",
+    },
+  ],
+
+  // Furniture Page - Offers on Office Chairs
+  offersOnOfficeChairs: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/offersOnOfficeChairs/01-Greensoul.webp",
+        import.meta.url,
+      ).href,
+      alt: "Greensoul",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/offersOnOfficeChairs/02-Astride.webp",
+        import.meta.url,
+      ).href,
+      alt: "Astride",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/offersOnOfficeChairs/03-IAFA.webp",
+        import.meta.url,
+      ).href,
+      alt: "IAFA",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/offersOnOfficeChairs/04-Oakcraft.webp",
+        import.meta.url,
+      ).href,
+      alt: "Oakcraft",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/offersOnOfficeChairs/05-Cellbell.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cellbell",
+      link: "/category/office-chairs",
+    },
+  ],
+
+  // Accessories Page - Women's Accessories
+  womensAccessories : [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/01-sling.png",
+        import.meta.url,
+      ).href,
+      alt: "Sling Bags",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/02-hair.png",
+        import.meta.url,
+      ).href,
+      alt: "Hair Accessories",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/03-earrings.png",
+        import.meta.url,
+      ).href,
+      alt: "Earrings",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/04-neckLace.png",
+        import.meta.url,
+      ).href,
+      alt: "Necklaces",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/05-sunglasses.png",
+        import.meta.url,
+      ).href,
+      alt: "Sunglasses",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/06-rings.png",
+        import.meta.url,
+      ).href,
+      alt: "Rings",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/07-bracelets.png",
+        import.meta.url,
+      ).href,
+      alt: "Bracelets",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/08-wallets.png",
+        import.meta.url,
+      ).href,
+      alt: "Wallets",
+      link: "/category/accessories",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/09-watches.png",
+        import.meta.url,
+      ).href,
+      alt: "Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 10,
+      image: new URL(
+        "../assets/images/03-Accessories/women'sAccessories/10-handbags.png",
+        import.meta.url,
+      ).href,
+      alt: "Handbags",
+      link: "/category/accessories",
+    },
+  ],
 };
 
 export default topDeals;

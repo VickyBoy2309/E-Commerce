@@ -238,61 +238,227 @@ const giftsSavings = {
 
   // Sports & Fitness Page - Best Budget Combos
   sportsBestBudgetCombos: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/01-Home gym combos.webp",
-      import.meta.url,
-    ).href,
-    alt: "Home Gym Combos",
-    link: "/category/sports-fitness",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/02-Premium treadmills.webp",
-      import.meta.url,
-    ).href,
-    alt: "Premium Treadmills",
-    link: "/category/sports-fitness",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/03-Badminton kits.webp",
-      import.meta.url,
-    ).href,
-    alt: "Badminton Kits",
-    link: "/category/sports-fitness",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/04-Dumbbells & more.webp",
-      import.meta.url,
-    ).href,
-    alt: "Dumbbells & More",
-    link: "/category/sports-fitness",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/05-Yoga mats.webp",
-      import.meta.url,
-    ).href,
-    alt: "Yoga Mats",
-    link: "/category/sports-fitness",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/10-Sports and Fitness/bestBudgetCombos/06-Kids' favorites.webp",
-      import.meta.url,
-    ).href,
-    alt: "Kids' Favorites",
-    link: "/category/sports-fitness",
-  },
-],
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/01-Home gym combos.webp",
+        import.meta.url,
+      ).href,
+      alt: "Home Gym Combos",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/02-Premium treadmills.webp",
+        import.meta.url,
+      ).href,
+      alt: "Premium Treadmills",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/03-Badminton kits.webp",
+        import.meta.url,
+      ).href,
+      alt: "Badminton Kits",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/04-Dumbbells & more.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dumbbells & More",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/05-Yoga mats.webp",
+        import.meta.url,
+      ).href,
+      alt: "Yoga Mats",
+      link: "/category/sports-fitness",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/10-Sports and Fitness/bestBudgetCombos/06-Kids' favorites.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids' Favorites",
+      link: "/category/sports-fitness",
+    },
+  ],
+
+  // Furniture Page - Top 20 Crazy Deals
+  top20CrazyDealsLive: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/01-Godrej Interio.webp",
+        import.meta.url,
+      ).href,
+      alt: "Godrej Interio",
+      link: "/category/furniture",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/02-Wakefit.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakefit",
+      link: "/category/furniture",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/03-Nilkamal.webp",
+        import.meta.url,
+      ).href,
+      alt: "Nilkamal",
+      link: "/category/furniture",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/04-Century.webp",
+        import.meta.url,
+      ).href,
+      alt: "Century",
+      link: "/category/furniture",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/05-Green Soul.webp",
+        import.meta.url,
+      ).href,
+      alt: "Green Soul",
+      link: "/category/furniture",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/06-Ganpati Arts.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ganpati Arts",
+      link: "/category/furniture",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/07-The Sleep Company.webp",
+        import.meta.url,
+      ).href,
+      alt: "The Sleep Company",
+      link: "/category/furniture",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/08-IAFA Furniture.webp",
+        import.meta.url,
+      ).href,
+      alt: "IAFA Furniture",
+      link: "/category/furniture",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/09-Wakesure.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakesure",
+      link: "/category/furniture",
+    },
+    {
+      id: 10,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/10-Astride.webp",
+        import.meta.url,
+      ).href,
+      alt: "Astride",
+      link: "/category/furniture",
+    },
+    {
+      id: 11,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/11-Sleepyhead.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sleepyhead",
+      link: "/category/furniture",
+    },
+    {
+      id: 12,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/12-Flipkart Perfect Homes.webp",
+        import.meta.url,
+      ).href,
+      alt: "Flipkart Perfect Homes",
+      link: "/category/furniture",
+    },
+    {
+      id: 13,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/13-Emma.webp",
+        import.meta.url,
+      ).href,
+      alt: "Emma",
+      link: "/category/furniture",
+    },
+    {
+      id: 14,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/14-Portronics.webp",
+        import.meta.url,
+      ).href,
+      alt: "Portronics",
+      link: "/category/furniture",
+    },
+    {
+      id: 15,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/15-Wooden Street.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wooden Street",
+      link: "/category/furniture",
+    },
+    {
+      id: 16,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/16-Duroflex.webp",
+        import.meta.url,
+      ).href,
+      alt: "Duroflex",
+      link: "/category/furniture",
+    },
+    {
+      id: 17,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/17-Kendalwood.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kendalwood",
+      link: "/category/furniture",
+    },
+    {
+      id: 18,
+      image: new URL(
+        "../assets/images/11-Furniture/top20CrazyDeals/18-SleepyHug.webp",
+        import.meta.url,
+      ).href,
+      alt: "SleepyHug",
+      link: "/category/furniture",
+    },
+  ],
 };
 
 export default giftsSavings;
