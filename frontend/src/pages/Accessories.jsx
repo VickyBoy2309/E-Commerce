@@ -31,9 +31,8 @@ export default function Accessories() {
 
       <TopDeals title="Men's Accessories" products={topDeals.mensAccessories} />
 
-<<<<<<< HEAD
+
       <TopDeals title="Women's Accessories" products={topDeals.womensAccessories}  />
-=======
       <TopDeals
         title="Women's Accessories"
         products={topDeals.womensAccessories}
@@ -98,7 +97,6 @@ export default function Accessories() {
         products={topDeals.officeWorkAccessories}
       />
 
->>>>>>> 8179a6c91a393427ad3d75827094f28adb28d6af
     </main>
   );
 }

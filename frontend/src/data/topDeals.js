@@ -3943,6 +3943,86 @@ hotOffThePress: [
   },
 ],
 
+// Books - India's Exam Library
+indiasExamLibrary: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/india'sExamLibrary/01-UPSC-Civilservices.webp",
+      import.meta.url,
+    ).href,
+    alt: "UPSC and Civil Services",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/india'sExamLibrary/02-Engineering.webp",
+      import.meta.url,
+    ).href,
+    alt: "Engineering Books",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/india'sExamLibrary/03-Class-10Books.webp",
+      import.meta.url,
+    ).href,
+    alt: "Class 10 Books",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/india'sExamLibrary/04-MedicalEntrance.webp",
+      import.meta.url,
+    ).href,
+    alt: "Medical Entrance Books",
+    link: "/category/books",
+  },
+],
+
+// Books - For All Degrees
+forAllDegrees: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/forAllDegrees/01-MedicineAndNursing.webp",
+      import.meta.url,
+    ).href,
+    alt: "Medicine and Nursing",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/forAllDegrees/02-Law.webp",
+      import.meta.url,
+    ).href,
+    alt: "Law Books",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/forAllDegrees/03-Finance.webp",
+      import.meta.url,
+    ).href,
+    alt: "Finance Books",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/forAllDegrees/04-Engineering.webp",
+      import.meta.url,
+    ).href,
+    alt: "Engineering Books",
+    link: "/category/books",
+  },
+],
+
 }
 
 export default topDeals;

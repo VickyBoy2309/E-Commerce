@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+import { Link } from "react-router-dom";
 // Slideshow Banner Imports
 import PromoSlider from "../components/layout/PromoSlider.jsx";
 import { promoBanners } from "../data/promoBanner.js";
@@ -17,11 +17,19 @@ import fictionBackground from "../assets/images/12-Books/fiction/Fiction backgro
 // Non Fiction Background
 import nonfictionBackground from "../assets/images/12-Books/nonfiction/Non-fiction background.png";
 
+// India's Exam Library
+import indiasExamLibrary from "../assets/images/12-Books/india'sExamLibrary/india'sExamBackground.png";
+
 // Styles
 import "../styles/Books.css";
 
 // Shop By Language
 import shopByLanguage from "../data/shopByLanguage.js";
+
+// Shop By Budget
+import priceDrop199 from "../assets/images/12-Books/budgetBuys/01-199.webp";
+import priceDrop299 from "../assets/images/12-Books/budgetBuys/02-299.webp";
+import priceDrop499 from "../assets/images/12-Books/budgetBuys/03-499.webp";
 
 export default function Books() {
   return (
@@ -75,6 +83,49 @@ export default function Books() {
           ))}
         </div>
       </section>
+
+      {/* Budget Buys */}
+      <div className="price-drop">
+        <h2>Budget Buys</h2>
+
+        <div className="price-drop-images">
+          <Link
+            to="/accessories/products?maxPrice=199"
+            className="price-drop-card"
+          >
+            <img src={priceDrop199} alt="Shop accessories under ₹99" />
+          </Link>
+
+          <Link
+            to="/accessories/products?maxPrice=299"
+            className="price-drop-card"
+          >
+            <img src={priceDrop299} alt="Shop accessories under ₹199" />
+          </Link>
+
+          <Link
+            to="/accessories/products?maxPrice=399"
+            className="price-drop-card"
+          >
+            <img src={priceDrop499} alt="Shop accessories under ₹999" />
+          </Link>
+        </div>
+      </div>
+
+      {/* India's Exam Library */}
+      <TopDeals
+        title="India's Exam Library"
+        products={topDeals.indiasExamLibrary}
+        backgroundImage={indiasExamLibrary}
+      />
+
+      {/* For All Degrees */}
+      <TopDeals
+        title="For All Degrees"
+        products={topDeals.forAllDegrees}
+      />
+
     </main>
+    
   );
 }
