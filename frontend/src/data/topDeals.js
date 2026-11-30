@@ -3384,6 +3384,243 @@ officeWorkAccessories: [
     link: "/category/accessories",
   },
 ],
+
+// Books - Fiction
+fiction: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/fiction/01-Adventure.webp",
+      import.meta.url,
+    ).href,
+    alt: "Adventure",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/fiction/02-Romance.webp",
+      import.meta.url,
+    ).href,
+    alt: "Romance",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/fiction/03-Mystery-thriller.webp",
+      import.meta.url,
+    ).href,
+    alt: "Mystery and Thriller",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/fiction/04-Fantasy.webp",
+      import.meta.url,
+    ).href,
+    alt: "Fantasy",
+    link: "/category/books",
+  },
+  {
+    id: 5,
+    image: new URL(
+      "../assets/images/12-Books/fiction/05-Historical.webp",
+      import.meta.url,
+    ).href,
+    alt: "Historical",
+    link: "/category/books",
+  },
+],
+
+// Books - Non Fiction
+nonFiction: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/nonFiction/01-Self-help.webp",
+      import.meta.url,
+    ).href,
+    alt: "Self Help",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/nonFiction/02-Magazines.webp",
+      import.meta.url,
+    ).href,
+    alt: "Magazines",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/nonFiction/03-Blographles.webp",
+      import.meta.url,
+    ).href,
+    alt: "Biographies",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/nonFiction/04-Business.webp",
+      import.meta.url,
+    ).href,
+    alt: "Business",
+    link: "/category/books",
+  },
+  {
+    id: 5,
+    image: new URL(
+      "../assets/images/12-Books/nonFiction/05-Health-fitness.webp",
+      import.meta.url,
+    ).href,
+    alt: "Health and Fitness",
+    link: "/category/books",
+  },
+],
+
+// Books - Banner
+  booksBanners: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/banner/Evergreen-Reads.png",
+        import.meta.url,
+      ).href,
+      alt: "Diwali gifts",
+      link: "/beauty/diwali-gifts",
+    },
+  ],
+
+// Books - Kids Faves
+kidsFaves: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/kidsFaves/01-0-2.webp",
+      import.meta.url,
+    ).href,
+    alt: "Kids Books 0-2 Years",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/kidsFaves/02-3-5.webp",
+      import.meta.url,
+    ).href,
+    alt: "Kids Books 3-5 Years",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/kidsFaves/03-6-8.webp",
+      import.meta.url,
+    ).href,
+    alt: "Kids Books 6-8 Years",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/kidsFaves/04-9-12.webp",
+      import.meta.url,
+    ).href,
+    alt: "Kids Books 9-12 Years",
+    link: "/category/books",
+  },
+  {
+    id: 5,
+    image: new URL(
+      "../assets/images/12-Books/kidsFaves/05-Teen & young.webp",
+      import.meta.url,
+    ).href,
+    alt: "Teen and Young Adult Books",
+    link: "/category/books",
+  },
+],
+
+// Books - Hot Off The Press
+hotOffThePress: [
+  {
+    id: 1,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/01-taiwan-travelogue.webp",
+      import.meta.url,
+    ).href,
+    alt: "Taiwan Travelogue",
+    link: "/category/books",
+  },
+  {
+    id: 2,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/02-heart-lover.webp",
+      import.meta.url,
+    ).href,
+    alt: "Heart Lover",
+    link: "/category/books",
+  },
+  {
+    id: 3,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/03-humans-first.webp",
+      import.meta.url,
+    ).href,
+    alt: "Humans First",
+    link: "/category/books",
+  },
+  {
+    id: 4,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/04-whistler.webp",
+      import.meta.url,
+    ).href,
+    alt: "Whistler",
+    link: "/category/books",
+  },
+  {
+    id: 5,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/05-secret-eligibles.webp",
+      import.meta.url,
+    ).href,
+    alt: "Secret Eligibles",
+    link: "/category/books",
+  },
+  {
+    id: 6,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/06-yesteryear.webp",
+      import.meta.url,
+    ).href,
+    alt: "Yesteryear",
+    link: "/category/books",
+  },
+  {
+    id: 7,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/07-unbothered.webp",
+      import.meta.url,
+    ).href,
+    alt: "Unbothered",
+    link: "/category/books",
+  },
+  {
+    id: 8,
+    image: new URL(
+      "../assets/images/12-Books/hotOffThePress/08-could-have-been-her.webp",
+      import.meta.url,
+    ).href,
+    alt: "Could Have Been Her",
+    link: "/category/books",
+  },
+],
+
 }
 
 export default topDeals;

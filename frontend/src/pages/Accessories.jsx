@@ -16,6 +16,7 @@ import topDeals from "../data/topDeals.js";
 // Jewellery & Ornaments Background
 import jewelleryBackground from "../assets/images/03-Accessories/jewelleryOrnaments/Background Banner.png";
 
+// Shop By Budget
 import priceDrop99 from "../assets/images/03-Accessories/shopByBudget/01-99.webp";
 import priceDrop199 from "../assets/images/03-Accessories/shopByBudget/02-199.webp";
 import priceDrop999 from "../assets/images/03-Accessories/shopByBudget/03-999.webp";
