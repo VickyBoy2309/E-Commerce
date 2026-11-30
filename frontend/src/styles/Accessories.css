@@ -23,6 +23,70 @@
 }
 
 /* ========================================
+   PRICE SURPRISE STORE
+======================================== */
+
+.price-drop {
+  width: 100%;
+  max-width: 1300px;
+  margin: 25px auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.price-drop h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.price-drop-images {
+  display: grid;
+  grid-template-columns: repeat(3, 265px);
+  gap: 15px;
+}
+
+.price-drop-card {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.price-drop-card img {
+  display: block;
+  width: 85%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.price-drop-card:hover img .price-drop-card img{
+  transform: scale(1.02);  
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .price-drop-images {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .price-drop h2 {
+    font-size: 21px;
+  }
+
+  .price-drop-images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+/* ========================================
    RESPONSIVE DESIGN
 ======================================== */
 
