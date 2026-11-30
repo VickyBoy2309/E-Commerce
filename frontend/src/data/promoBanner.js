@@ -1151,4 +1151,80 @@ export const promoBanners = {
       link: "/category/ovens",
     },
   ],
+
+  // Furniture Page - Slideshow
+  furnitureSlideshow: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/01-warm-and-grounded.webp",
+        import.meta.url,
+      ).href,
+      alt: "Warm and Grounded",
+      link: "/category/furniture",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/02-smart-ergonomics-wfh.webp",
+        import.meta.url,
+      ).href,
+      alt: "Smart Ergonomics WFH",
+      link: "/category/office-furniture",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/03-quiet-luxury.webp",
+        import.meta.url,
+      ).href,
+      alt: "Quiet Luxury",
+      link: "/category/furniture",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/04-cosy-done-right.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cosy Done Right",
+      link: "/category/furniture",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/05-new-indian-home.webp",
+        import.meta.url,
+      ).href,
+      alt: "New Indian Home",
+      link: "/category/home-decor",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/06-regal-velvet.webp",
+        import.meta.url,
+      ).href,
+      alt: "Regal Velvet",
+      link: "/category/furniture",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/07-eco-conscious-natural-cane.webp",
+        import.meta.url,
+      ).href,
+      alt: "Eco Conscious Natural Cane",
+      link: "/category/furniture",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/slideshow/08-japandi-minimalist-solidwood.webp",
+        import.meta.url,
+      ).href,
+      alt: "Japandi Minimalist Solidwood",
+      link: "/category/furniture",
+    },
+  ],
 };

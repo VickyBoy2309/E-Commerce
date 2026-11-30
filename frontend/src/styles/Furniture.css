@@ -43,6 +43,116 @@
 }
 
 /* ========================================
+   FURNITURE - BUDGET WONDERS
+======================================== */
+
+.furniture-budget-wonders {
+  display: grid;
+  grid-template-columns: repeat(3, 213px);
+  gap: 24px 26px;
+
+  width: 100%;
+  max-width: 1300px;
+
+  margin: 25px auto;
+  padding: 0 5px;
+
+  box-sizing: border-box;
+}
+
+/* Individual Images */
+.furniture-budget-wonders img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* ========================================
+   BUDGET WONDERS TITLE
+======================================== */
+
+.furniture-budget-wonders-section {
+  width: 100%;
+  max-width: 1300px;
+  margin: 25px auto;
+  padding: 0 5px;
+  box-sizing: border-box;
+}
+
+.furniture-budget-wonders-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin: 0 0 20px 0;
+  text-align: left;
+}
+
+/* ========================================
+   BUDGET WONDERS IMAGES
+======================================== */
+
+.furniture-budget-wonders {
+  display: grid;
+  grid-template-columns: repeat(3, 213px);
+  gap: 24px 26px;
+  width: 100%;
+}
+
+.furniture-budget-wonders img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* ========================================
+   LAPTOP RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+  .furniture-budget-wonders {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 750px;
+    gap: 20px;
+  }
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+  .furniture-budget-wonders {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    padding: 0 15px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 480px) {
+  .furniture-budget-wonders {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 0 12px;
+  }
+}
+
+/* ========================================
    RESPONSIVE DESIGN
 ======================================== */
 

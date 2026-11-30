@@ -2782,7 +2782,7 @@ const topDeals = {
   ],
 
   // Accessories Page - Women's Accessories
-  womensAccessories : [
+  womensAccessories: [
     {
       id: 1,
       image: new URL(
@@ -2872,6 +2872,328 @@ const topDeals = {
       ).href,
       alt: "Handbags",
       link: "/category/accessories",
+    },
+  ],
+
+  // Furniture Page - Low Price Everyday
+  lowPriceEveryday: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/01-Dining Sets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dining Sets",
+      link: "/category/dining-sets",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/02-Home temples.webp",
+        import.meta.url,
+      ).href,
+      alt: "Home Temples",
+      link: "/category/home-temples",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/03-Wardrobes.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wardrobes",
+      link: "/category/wardrobes",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/04-Book shelfs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Book Shelves",
+      link: "/category/bookshelves",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/05-Beds.webp",
+        import.meta.url,
+      ).href,
+      alt: "Beds",
+      link: "/category/beds",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/06-Swings.webp",
+        import.meta.url,
+      ).href,
+      alt: "Swings",
+      link: "/category/swings",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/lowPricesEveryday/07-Cabinets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cabinets",
+      link: "/category/cabinets",
+    },
+  ],
+
+  // Furniture Page - Hurry and Shop Now!
+  hurryAndShopNow: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/01-Sleepwell.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sleepwell",
+      link: "/category/mattresses",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/02-Carlton London.webp",
+        import.meta.url,
+      ).href,
+      alt: "Carlton London",
+      link: "/category/furniture",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/03-Godrej Interio.webp",
+        import.meta.url,
+      ).href,
+      alt: "Godrej Interio",
+      link: "/category/furniture",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/04-Sleepyhead.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sleepyhead",
+      link: "/category/mattresses",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/05-Wakesure.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakesure",
+      link: "/category/furniture",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/06-Green Soul.webp",
+        import.meta.url,
+      ).href,
+      alt: "Green Soul",
+      link: "/category/chairs",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/07-Astride.webp",
+        import.meta.url,
+      ).href,
+      alt: "Astride",
+      link: "/category/furniture",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/08-Wakefit.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wakefit",
+      link: "/category/furniture",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/11-Furniture/hurryAndShopNow/09-Nilkamal.webp",
+        import.meta.url,
+      ).href,
+      alt: "Nilkamal",
+      link: "/category/furniture",
+    },
+  ],
+
+  // Furniture Page - Deals Refresh
+  dealsRefresh: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/01-Hydraulic Beds.webp",
+        import.meta.url,
+      ).href,
+      alt: "Hydraulic Beds",
+      link: "/category/beds",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/02-Pooja Units.webp",
+        import.meta.url,
+      ).href,
+      alt: "Pooja Units",
+      link: "/category/pooja-units",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/03-Queen Mattresses.webp",
+        import.meta.url,
+      ).href,
+      alt: "Queen Mattresses",
+      link: "/category/mattresses",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/04-Office Tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Office Tables",
+      link: "/category/office-tables",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/05-Coffee Tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Coffee Tables",
+      link: "/category/coffee-tables",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/06-Dining Tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dining Tables",
+      link: "/category/dining-tables",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/07-Wardrobes.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wardrobes",
+      link: "/category/wardrobes",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/08-Gaming Chairs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Chairs",
+      link: "/category/gaming-chairs",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsRefresh/09-Sofa Beds.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sofa Beds",
+      link: "/category/sofa-beds",
+    },
+  ],
+
+  // Furniture Page - Top 10 BestSellers
+  top10BestSellers: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/01-beds.webp",
+        import.meta.url,
+      ).href,
+      alt: "Beds",
+      link: "/category/beds",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/02-sofas.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sofas",
+      link: "/category/sofas",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/03-office-chairs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Office Chairs",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/04-storage-beds.webp",
+        import.meta.url,
+      ).href,
+      alt: "Storage Beds",
+      link: "/category/beds",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/05-3-seater-sofas.webp",
+        import.meta.url,
+      ).href,
+      alt: "3 Seater Sofas",
+      link: "/category/sofas",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/06-almirahs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Almirahs",
+      link: "/category/wardrobes",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/07-coffee-tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Coffee Tables",
+      link: "/category/coffee-tables",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/08-mattresses.webp",
+        import.meta.url,
+      ).href,
+      alt: "Mattresses",
+      link: "/category/mattresses",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/11-Furniture/top10BestSellers/09-office-chairs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Office Chairs",
+      link: "/category/office-chairs",
     },
   ],
 };

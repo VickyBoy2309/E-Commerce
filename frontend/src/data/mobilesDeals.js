@@ -2758,6 +2758,314 @@ const mobilesDeals = {
       link: "/category/sports-fitness",
     },
   ],
+
+  // Furniture Page - Choices For Everyday Space
+  choicesForEverySpace: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/01-Dining kitchen.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dining Kitchen",
+      link: "/category/dining-kitchen",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/02-Bedroom.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bedroom",
+      link: "/category/bedroom",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/03-Living room.webp",
+        import.meta.url,
+      ).href,
+      alt: "Living Room",
+      link: "/category/living-room",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/04-Storage.webp",
+        import.meta.url,
+      ).href,
+      alt: "Storage",
+      link: "/category/storage",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/05-Study office.webp",
+        import.meta.url,
+      ).href,
+      alt: "Study Office",
+      link: "/category/study-office",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/choicesForEverySpace/06-Outdoor.webp",
+        import.meta.url,
+      ).href,
+      alt: "Outdoor",
+      link: "/category/outdoor-furniture",
+    },
+  ],
+
+  // Furniture Page - Celebrity Loved Brands
+  celebrityLovedBrands: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/01-M S Dhoni.webp",
+        import.meta.url,
+      ).href,
+      alt: "M S Dhoni",
+      link: "/category/furniture",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/02-Siddharth.webp",
+        import.meta.url,
+      ).href,
+      alt: "Siddharth",
+      link: "/category/furniture",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/03-Virat Kohli.webp",
+        import.meta.url,
+      ).href,
+      alt: "Virat Kohli",
+      link: "/category/furniture",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/04-Kareena Kapoor.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kareena Kapoor",
+      link: "/category/furniture",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/05-Ranbir Kapoor.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ranbir Kapoor",
+      link: "/category/furniture",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/celebrityLovedBrands/06-Soha.webp",
+        import.meta.url,
+      ).href,
+      alt: "Soha",
+      link: "/category/furniture",
+    },
+  ],
+
+  // Furniture Page - Deals On NammaCart Original
+  dealsOnNammacartOriginals: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/01-Office tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Office Tables",
+      link: "/category/office-tables",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/02-TV units.webp",
+        import.meta.url,
+      ).href,
+      alt: "TV Units",
+      link: "/category/tv-units",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/03-Sofas.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sofas",
+      link: "/category/sofas",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/04-Office chairs.webp",
+        import.meta.url,
+      ).href,
+      alt: "Office Chairs",
+      link: "/category/office-chairs",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/05-Coffee table.webp",
+        import.meta.url,
+      ).href,
+      alt: "Coffee Tables",
+      link: "/category/coffee-tables",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/06-dining sets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dining Sets",
+      link: "/category/dining-sets",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnNammacartOriginals/07-Wardrobes.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wardrobes",
+      link: "/category/wardrobes",
+    },
+  ],
+
+  // Furniture Page - Savings On Everyday Needs
+  savingsOnEverydayNeeds: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/01-cabinets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cabinets",
+      link: "/category/cabinets",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/02-bean-bags.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bean Bags",
+      link: "/category/bean-bags",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/03-kitchen-cabinets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kitchen Cabinets",
+      link: "/category/kitchen-cabinets",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/04-ottomans.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ottomans",
+      link: "/category/ottomans",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/05-stools.webp",
+        import.meta.url,
+      ).href,
+      alt: "Stools",
+      link: "/category/stools",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/06-side-tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Side Tables",
+      link: "/category/side-tables",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/07-bookshelves.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bookshelves",
+      link: "/category/bookshelves",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/11-Furniture/savingsOnEverydayNeeds/08-bar-cabinets.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bar Cabinets",
+      link: "/category/bar-cabinets",
+    },
+  ],
+
+  // Furniture Page - Deals On Living Room
+  dealsOnLivingRoom: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnLivingRoom/01-L-shaped sofas.webp",
+        import.meta.url,
+      ).href,
+      alt: "L-Shaped Sofas",
+      link: "/category/sofas",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnLivingRoom/02-TV units.webp",
+        import.meta.url,
+      ).href,
+      alt: "TV Units",
+      link: "/category/tv-units",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnLivingRoom/03-Home temples.webp",
+        import.meta.url,
+      ).href,
+      alt: "Home Temples",
+      link: "/category/home-temples",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnLivingRoom/04-Coffee tables.webp",
+        import.meta.url,
+      ).href,
+      alt: "Coffee Tables",
+      link: "/category/coffee-tables",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/11-Furniture/dealsOnLivingRoom/05-3-seater sofas.webp",
+        import.meta.url,
+      ).href,
+      alt: "3 Seater Sofas",
+      link: "/category/sofas",
+    },
+  ],
 };
 
 export default mobilesDeals;

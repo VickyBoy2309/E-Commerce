@@ -21,7 +21,7 @@ export default function Accessories() {
 
       <TopDeals title="Men's Accessories" products={topDeals.mensAccessories} />
 
-      <TopDeals title="Women's Accessories" products={topDeals.womensAccessories} />
+      <TopDeals title="Women's Accessories" products={topDeals.womensAccessories}  />
     </main>
   );
 }

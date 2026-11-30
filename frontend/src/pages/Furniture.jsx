@@ -18,10 +18,22 @@ import bestSellingMattressesBackgroundBanner from "../assets/images/11-Furniture
 import trendingDealsOnBedsBackgroundBanner from "../assets/images/11-Furniture/trendingDealsOnBeds/Background Banner.png";
 import bestDealsOnSofasBackgroundBanner from "../assets/images/11-Furniture/bestDealsOnSofas/Background Banner.png";
 import offersOnOfficeChairsBackgroundBanner from "../assets/images/11-Furniture/offersOnOfficeChairs/Background Banner.png";
+import lowPriceBackgroundBanner from "../assets/images/11-Furniture/lowPricesEveryday/Background Banner.png";
+import hurryShopNowBackgroundBanner from "../assets/images/11-Furniture/hurryAndShopNow/Background Banner.png";
+import dealsRefreshBackgroundBanner from "../assets/images/11-Furniture/dealsRefresh/Background Banner.png";
+import top10BestSellersBackgroundBanner from "../assets/images/11-Furniture/top10BestSellers/Background Banner.png";
 
 import top20CrazyDealsTop from "../assets/images/11-Furniture/top20CrazyDeals/Top Banner.png";
 import giftsSavings from "../data/giftsSavings.js";
 import top20CrazyDealsBottom from "../assets/images/11-Furniture/top20CrazyDeals/Bottom Banner.webp";
+
+// Budget Wonders Image Imports
+import budgetWonder5000 from "../assets/images/11-Furniture/budgetWonders/01-5000.webp";
+import budgetWonder15000 from "../assets/images/11-Furniture/budgetWonders/02-15000.webp";
+import budgetWonder30000 from "../assets/images/11-Furniture/budgetWonders/03-30000.webp";
+
+import MobilesDeals from "../components/layout/MobilesDeals.jsx";
+import mobilesDeals from "../data/mobilesDeals.js";
 
 export default function Furniture() {
   return (
@@ -99,6 +111,76 @@ export default function Furniture() {
           className="beauty-budget-bottom-banner"
         />
       </section>
+
+      <TopDeals
+        title="Low Price Everyday"
+        products={topDeals.lowPriceEveryday}
+        backgroundImage={lowPriceBackgroundBanner}
+        className="top-deals-tech"
+      />
+      <TopDeals
+        title="Hurry And Shop Now!"
+        products={topDeals.hurryAndShopNow}
+        backgroundImage={hurryShopNowBackgroundBanner}
+        className="top-deals-tech"
+      />
+      <TopDeals
+        title="Hurry And Shop Now!"
+        products={topDeals.dealsRefresh}
+        backgroundImage={dealsRefreshBackgroundBanner}
+        className="top-deals-tech"
+      />
+
+      {/* Budget Wonders Section */}
+      <section className="furniture-budget-wonders-section">
+        <h2 className="furniture-budget-wonders-title">Best Budget Wonders</h2>
+
+        <div className="furniture-budget-wonders">
+          <img src={budgetWonder5000} alt="Budget Wonders 5000" />
+          <img src={budgetWonder15000} alt="Budget Wonders 15000" />
+          <img src={budgetWonder30000} alt="Budget Wonders 30000" />
+        </div>
+      </section>
+
+      {/* Slideshow Banners */}
+      <PromoSlider
+        banners={promoBanners.furnitureSlideshow}
+        className="for-you-promo-slider"
+      />
+
+      <MobilesDeals
+        title="Choice For Everyday Space"
+        products={mobilesDeals.choicesForEverySpace}
+        className="budget-deals"
+      />
+
+      <TopDeals
+        title="Top 10 Best Sellers"
+        products={topDeals.top10BestSellers}
+        backgroundImage={top10BestSellersBackgroundBanner}
+        className="top-deals-tech"
+      />
+
+      <MobilesDeals
+        title="Celebrity Loved Brands"
+        products={mobilesDeals.celebrityLovedBrands}
+        className="budget-deals"
+      />
+      <MobilesDeals
+        title="Deals On NammaCart Originals"
+        products={mobilesDeals.dealsOnNammacartOriginals}
+        className="budget-deals"
+      />
+      <MobilesDeals
+        title="Savings On Everyday Needs"
+        products={mobilesDeals.savingsOnEverydayNeeds}
+        className="budget-deals"
+      />
+      <MobilesDeals
+        title="Deals On Living Room"
+        products={mobilesDeals.dealsOnLivingRoom}
+        className="budget-deals"
+      />
     </main>
   );
 }
