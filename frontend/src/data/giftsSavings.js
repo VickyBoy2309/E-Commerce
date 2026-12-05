@@ -459,6 +459,82 @@ const giftsSavings = {
       link: "/category/furniture",
     },
   ],
+
+  // Gaming Page - Gaming Zone
+  gamingZone: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/01-Gaming-Keyboards.png",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Keyboards",
+      link: "/category/gaming-keyboards",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/02-Gaming-Mouse.png",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Mouse",
+      link: "/category/gaming-mouse",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/03-Game-Controllers.png",
+        import.meta.url,
+      ).href,
+      alt: "Game Controllers",
+      link: "/category/game-controllers",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/04-Video-Games.png",
+        import.meta.url,
+      ).href,
+      alt: "Video Games",
+      link: "/category/video-games",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/05-Gaming-Monitors.png",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Monitors",
+      link: "/category/gaming-monitors",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/06-Gaming-Consoles.png",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Consoles",
+      link: "/category/gaming-consoles",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/07-Game-Wheels.png",
+        import.meta.url,
+      ).href,
+      alt: "Game Wheels",
+      link: "/category/game-wheels",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingZone/08-Gaming-Headsets.png",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Headsets",
+      link: "/category/gaming-headsets",
+    },
+  ],
 };
 
 export default giftsSavings;

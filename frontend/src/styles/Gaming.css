@@ -22,6 +22,408 @@
   box-sizing: border-box;
 }
 
+/* BBD Celebrity Banner */
+.BBD-celeb-banner {
+  display: block;
+  width: 100%;
+  max-width: 1300px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+.gaming-page .mid-range-deals img {
+  border-radius: 12px;
+}
+
+/* ========================================
+   NAMMACART - GAMING ZONE SECTION
+======================================== */
+
+.gaming-zone-section {
+  width: calc(100% - 40px);
+  max-width: 1300px;
+  margin: 35px auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   SECTION TITLE
+======================================== */
+
+.gaming-zone-title {
+  margin: 0 0 20px;
+  padding: 0;
+
+  color: #111;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+
+/* ========================================
+   GAMING ZONE GRID
+======================================== */
+
+.gaming-zone-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  width: 100%;
+  gap: 16px;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   GAMING ZONE CARDS
+======================================== */
+
+.gaming-zone-link {
+  display: block;
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+  border-radius: 14px;
+
+  background: transparent;
+  text-decoration: none;
+
+  transform: translateY(0);
+  transition: transform 0.2s ease;
+}
+
+/* ========================================
+   GAMING ZONE IMAGES
+======================================== */
+
+.gaming-zone-image {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  border-radius: 45px;
+}
+
+/* ========================================
+   GAMING - SHOP BY PRICE SECTION
+======================================== */
+
+.gaming-shop-by-price-section {
+  width: calc(100% - 40px);
+  max-width: 1300px;
+  margin: 35px auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   TOP BANNER
+======================================== */
+
+.gaming-shop-by-price-banner {
+  width: 100%;
+  margin: 0 auto 22px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.gaming-shop-by-price-banner-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* ========================================
+   PRICE CARDS GRID
+======================================== */
+
+.gaming-shop-by-price-grid {
+  display: grid;
+
+  /* Three centered cards per row */
+  grid-template-columns: repeat(3, minmax(0, 220px));
+
+  justify-content: center;
+  align-items: start;
+
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   INDIVIDUAL PRICE CARDS
+======================================== */
+
+.gaming-shop-by-price-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+  border-radius: 12px;
+
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+/* Card Images */
+
+.gaming-shop-by-price-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Hover Effect */
+
+.gaming-shop-by-price-card:hover {
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   GAMING - DROP ZONE BEST LOOT DEALS
+======================================== */
+
+.gaming-page .drop-zone-banner {
+  width: calc(100% - 40px);
+  max-width: 1300px;
+  margin: 25px auto 35px;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.gaming-page .drop-zone-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+  .gaming-page .drop-zone-banner {
+    width: calc(100% - 30px);
+    margin: 20px auto 30px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+  .gaming-page .drop-zone-banner {
+    width: calc(100% - 20px);
+    margin: 15px auto 25px;
+  }
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+  .gaming-shop-by-price-section {
+    width: calc(100% - 30px);
+  }
+
+  .gaming-shop-by-price-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 750px;
+    gap: 18px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+  .gaming-shop-by-price-section {
+    width: calc(100% - 24px);
+    margin: 24px auto;
+  }
+
+  .gaming-shop-by-price-banner {
+    margin-bottom: 14px;
+  }
+
+  .gaming-shop-by-price-banner-image {
+    border-radius: 8px;
+  }
+
+  .gaming-shop-by-price-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 450px;
+    gap: 12px;
+  }
+
+  .gaming-shop-by-price-card {
+    border-radius: 9px;
+  }
+
+  .gaming-shop-by-price-card img {
+    border-radius: 9px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+  .gaming-shop-by-price-grid {
+    gap: 9px;
+  }
+}
+
+/* ========================================
+   HOVER EFFECT
+======================================== */
+
+@media (hover: hover) {
+  .gaming-zone-link:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* ========================================
+   LARGE DESKTOP
+======================================== */
+
+@media (min-width: 1440px) {
+  .gaming-zone-section {
+    max-width: 1300px;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .gaming-zone-section {
+    width: calc(100% - 30px);
+    margin: 28px auto;
+  }
+
+  .gaming-zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .gaming-zone-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .gaming-zone-section {
+    width: calc(100% - 20px);
+    margin: 22px auto;
+  }
+
+  .gaming-zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gaming-zone-title {
+    font-size: 21px;
+    margin-bottom: 14px;
+  }
+
+  .gaming-zone-link,
+  .gaming-zone-image {
+    border-radius: 10px;
+  }
+}
+
+/* ========================================
+   LARGE DESKTOP
+======================================== */
+
+@media (min-width: 1440px) {
+  .gaming-page .gaming-zone-section {
+    max-width: 1300px;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .gaming-page .gaming-zone-section {
+    width: calc(100% - 30px);
+  }
+
+  .gaming-page .gaming-zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px;
+  }
+
+  .gaming-page .gaming-zone-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .gaming-page .gaming-zone-section {
+    width: calc(100% - 20px);
+    margin: 22px auto;
+  }
+
+  .gaming-page .gaming-zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px;
+  }
+
+  .gaming-page .gaming-zone-title {
+    font-size: 21px;
+    margin-bottom: 14px;
+  }
+
+  .gaming-page .gaming-zone-grid .beauty-budget-combo-link,
+  .gaming-page .gaming-zone-grid .beauty-budget-combo-image {
+    border-radius: 9px;
+  }
+}
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */

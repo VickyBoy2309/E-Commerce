@@ -224,6 +224,73 @@ const shopByBudget = {
       link: "/category/sports-fitness",
     },
   ],
+
+  // Gaming Page - Shop by Price
+  shopByPrice: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/01-Under500.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹500",
+      link: "/category/gaming",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/02-Under2000.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹2,000",
+      link: "/category/gaming",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/03-Under5000.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹5,000",
+      link: "/category/gaming",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/04-Under10000.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹10,000",
+      link: "/category/gaming",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/05-Under20000.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹20,000",
+      link: "/category/gaming",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/06-Under50000.png",
+        import.meta.url,
+      ).href,
+      alt: "Under ₹50,000",
+      link: "/category/gaming",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/13-Gaming/shopByPrice/Top Banner.webp",
+        import.meta.url,
+      ).href,
+      alt: "Shop By Price Top Banner",
+      link: "/category/gaming",
+    },
+  ],
 };
 
 export default shopByBudget;

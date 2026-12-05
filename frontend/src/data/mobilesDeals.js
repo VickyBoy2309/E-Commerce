@@ -3066,6 +3066,277 @@ const mobilesDeals = {
       link: "/category/sofas",
     },
   ],
+
+  // Gaming Page - One Stop Gaming
+  oneStopGaming: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/01-Spinbot.webp",
+        import.meta.url,
+      ).href,
+      alt: "Spinbot",
+      link: "/category/gaming",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/02-Evofox.webp",
+        import.meta.url,
+      ).href,
+      alt: "Evofox",
+      link: "/category/gaming",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/03-Ant Esports.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ant Esports",
+      link: "/category/gaming",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/04-PS5 Games.webp",
+        import.meta.url,
+      ).href,
+      alt: "PS5 Games",
+      link: "/category/gaming",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/05-Cosmic Byte.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cosmic Byte",
+      link: "/category/gaming",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/oneStopGaming/06-Metashot.webp",
+        import.meta.url,
+      ).href,
+      alt: "Metashot",
+      link: "/category/gaming",
+    },
+  ],
+
+  // Gaming Page - Gaming Essentials
+  gamingEssentials: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingEssentials/01-Gaming Consoles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gaming Consoles",
+      link: "/category/gaming-consoles",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingEssentials/02-Gamepads.webp",
+        import.meta.url,
+      ).href,
+      alt: "Gamepads",
+      link: "/category/gamepads",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/gamingEssentials/03-Games.webp",
+        import.meta.url,
+      ).href,
+      alt: "Games",
+      link: "/category/video-games",
+    },
+  ],
+
+  //Gaming Page - Drop Zone
+  dropZoneBestLootDeals: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/dropZone-BestLootDeals/01- One S White.webp",
+        import.meta.url,
+      ).href,
+      alt: "One S White",
+      link: "/category/gaming",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/dropZone-BestLootDeals/02- Surge XB.webp",
+        import.meta.url,
+      ).href,
+      alt: "Surge XB",
+      link: "/category/gaming",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/dropZone-BestLootDeals/03- Cosmic byte Ares.webp",
+        import.meta.url,
+      ).href,
+      alt: "Cosmic Byte Ares",
+      link: "/category/gaming",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/dropZone-BestLootDeals/04-GP310 Gamepad.webp",
+        import.meta.url,
+      ).href,
+      alt: "GP310 Gamepad",
+      link: "/category/gaming",
+    },
+  ],
+  // Gaming Page - Choose Your Loadout
+  chooseYourLoadout: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/01-GTAV.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "GTA V",
+      link: "/category/video-games",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/02-Lego.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Lego",
+      link: "/category/video-games",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/03-Death.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Death",
+      link: "/category/video-games",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/04-LastOfUs.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Last of Us",
+      link: "/category/video-games",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/05-Ghost.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ghost",
+      link: "/category/video-games",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/06-LostSoul.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Lost Soul",
+      link: "/category/video-games",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/13-Gaming/choosesYourLoadout/07-AstroBot.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Astro Bot",
+      link: "/category/video-games",
+    },
+  ],
+
+  // Gaming Page - Choose Your Battle Ground
+  chooseYourBattleground: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/01-Racing-Wheel.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Racing Wheel",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/02-Gear-Shifter.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Gear Shifter",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/03-Handbrake.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Handbrake",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/04-Racing-Pedals.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Racing Pedals",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/05-Racing-Seat.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Racing Seat",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/06-Racing-Dashboard.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Racing Dashboard",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/07-Sequential-Shifter.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Sequential Shifter",
+      link: "/category/gaming-accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/13-Gaming/chooseYourBattleground/08-Racing-Wheel-Stand.JPEG",
+        import.meta.url,
+      ).href,
+      alt: "Racing Wheel Stand",
+      link: "/category/gaming-accessories",
+    },
+  ],
 };
 
 export default mobilesDeals;

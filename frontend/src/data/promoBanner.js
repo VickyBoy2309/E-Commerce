@@ -1227,4 +1227,83 @@ export const promoBanners = {
       link: "/category/furniture",
     },
   ],
+
+  psSlideShow: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/PlayStation Games & Accessories/01-Evofox.webp",
+        import.meta.url,
+      ).href,
+      alt: "Evofox",
+      link: "/category/gaming",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/PlayStation Games & Accessories/02-GTAVI.webp",
+        import.meta.url,
+      ).href,
+      alt: "GTA V",
+      link: "/category/gaming",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/PlayStation Games & Accessories/03-Wolverine.webp",
+        import.meta.url,
+      ).href,
+      alt: "Wolverine",
+      link: "/category/gaming",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/PlayStation Games & Accessories/04-PS5-Controller.webp",
+        import.meta.url,
+      ).href,
+      alt: "PS5 Controller",
+      link: "/category/gaming",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/PlayStation Games & Accessories/05-SpiderMan2.webp",
+        import.meta.url,
+      ).href,
+      alt: "Spider-Man 2",
+      link: "/category/gaming",
+    },
+  ],
+
+  // Gaming Page - Slideshow
+  gamingSlideshow: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/slideshow/01-BGMI-UC.webp",
+        import.meta.url,
+      ).href,
+      alt: "BGMI UC",
+      link: "/category/gaming",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/slideshow/02-Evofox-OneZ.webp",
+        import.meta.url,
+      ).href,
+      alt: "Evofox OneZ",
+      link: "/category/gaming",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/slideshow/03-Triggr-Striker.webp",
+        import.meta.url,
+      ).href,
+      alt: "Trigg Striker",
+      link: "/category/gaming",
+    },
+  ],
 };

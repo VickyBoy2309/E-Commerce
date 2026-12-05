@@ -3199,613 +3199,613 @@ const topDeals = {
 
   // Accessories Page - Jewellery & Ornaments
   jewelleryAndOrnaments: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/01-gold-plated.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Gold Plated",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/02-artificial.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Artificial Jewellery",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/03-pendants.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Pendants",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/04-anklets.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Anklets",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/05-brooches.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Brooches",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/06-nose-pins.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Nose Pins",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/07-silver.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Silver Jewellery",
-    link: "/category/accessories",
-  },
-  {
-    id: 8,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/08-bangles.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Bangles",
-    link: "/category/accessories",
-  },
-  {
-    id: 9,
-    image: new URL(
-      "../assets/images/03-Accessories/jewelleryOrnaments/09-chains.PNG",
-      import.meta.url,
-    ).href,
-    alt: "Chains",
-    link: "/category/accessories",
-  },
-],
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/01-gold-plated.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Gold Plated",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/02-artificial.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Artificial Jewellery",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/03-pendants.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Pendants",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/04-anklets.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Anklets",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/05-brooches.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Brooches",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/06-nose-pins.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Nose Pins",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/07-silver.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Silver Jewellery",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/08-bangles.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Bangles",
+      link: "/category/accessories",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/03-Accessories/jewelleryOrnaments/09-chains.PNG",
+        import.meta.url,
+      ).href,
+      alt: "Chains",
+      link: "/category/accessories",
+    },
+  ],
 
-// Accessories Page - travelAccessories
-travelAccessories: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/01-travel-organizers.png",
-      import.meta.url,
-    ).href,
-    alt: "Travel Organizers",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/02-travel-bottles.png",
-      import.meta.url,
-    ).href,
-    alt: "Travel Bottles",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/03-duffel-bags.png",
-      import.meta.url,
-    ).href,
-    alt: "Duffel Bags",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/04-luggage-tags.png",
-      import.meta.url,
-    ).href,
-    alt: "Luggage Tags",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/05-neck-pillows.png",
-      import.meta.url,
-    ).href,
-    alt: "Neck Pillows",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/06-passport-holders.png",
-      import.meta.url,
-    ).href,
-    alt: "Passport Holders",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/07-backpacks.png",
-      import.meta.url,
-    ).href,
-    alt: "Backpacks",
-    link: "/category/accessories",
-  },
-  {
-    id: 8,
-    image: new URL(
-      "../assets/images/03-Accessories/travelAccessories/08-trolley-bags.png",
-      import.meta.url,
-    ).href,
-    alt: "Trolley Bags",
-    link: "/category/accessories",
-  },
-],
+  // Accessories Page - travelAccessories
+  travelAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/01-travel-organizers.png",
+        import.meta.url,
+      ).href,
+      alt: "Travel Organizers",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/02-travel-bottles.png",
+        import.meta.url,
+      ).href,
+      alt: "Travel Bottles",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/03-duffel-bags.png",
+        import.meta.url,
+      ).href,
+      alt: "Duffel Bags",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/04-luggage-tags.png",
+        import.meta.url,
+      ).href,
+      alt: "Luggage Tags",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/05-neck-pillows.png",
+        import.meta.url,
+      ).href,
+      alt: "Neck Pillows",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/06-passport-holders.png",
+        import.meta.url,
+      ).href,
+      alt: "Passport Holders",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/07-backpacks.png",
+        import.meta.url,
+      ).href,
+      alt: "Backpacks",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/travelAccessories/08-trolley-bags.png",
+        import.meta.url,
+      ).href,
+      alt: "Trolley Bags",
+      link: "/category/accessories",
+    },
+  ],
 
-// Accessories Page - CoolAccessories
-coolAccessories: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/01-sunglasses.webp",
-      import.meta.url,
-    ).href,
-    alt: "Sunglasses",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/02-jhumkas.webp",
-      import.meta.url,
-    ).href,
-    alt: "Jhumkas",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/03-trolley-bags.webp",
-      import.meta.url,
-    ).href,
-    alt: "Trolley Bags",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/04-bangles.webp",
-      import.meta.url,
-    ).href,
-    alt: "Bangles",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/05-trendy-chains.webp",
-      import.meta.url,
-    ).href,
-    alt: "Trendy Chains",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/06-handbags.webp",
-      import.meta.url,
-    ).href,
-    alt: "Handbags",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/07-backpacks.webp",
-      import.meta.url,
-    ).href,
-    alt: "Backpacks",
-    link: "/category/accessories",
-  },
-  {
-    id: 8,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/08-earrings.webp",
-      import.meta.url,
-    ).href,
-    alt: "Earrings",
-    link: "/category/accessories",
-  },
-  {
-    id: 9,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/09-mens-watches.webp",
-      import.meta.url,
-    ).href,
-    alt: "Men's Watches",
-    link: "/category/accessories",
-  },
-  {
-    id: 10,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/10-belt-wallet.webp",
-      import.meta.url,
-    ).href,
-    alt: "Belt Wallet",
-    link: "/category/accessories",
-  },
-  {
-    id: 11,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/11-analog-watches.webp",
-      import.meta.url,
-    ).href,
-    alt: "Analog Watches",
-    link: "/category/accessories",
-  },
-  {
-    id: 12,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/12-digital-watches.webp",
-      import.meta.url,
-    ).href,
-    alt: "Digital Watches",
-    link: "/category/accessories",
-  },
-  {
-    id: 13,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/13-luxury-watches.webp",
-      import.meta.url,
-    ).href,
-    alt: "Luxury Watches",
-    link: "/category/accessories",
-  },
-  {
-    id: 14,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/14-school-backpacks.webp",
-      import.meta.url,
-    ).href,
-    alt: "School Backpacks",
-    link: "/category/accessories",
-  },
-  {
-    id: 15,
-    image: new URL(
-      "../assets/images/03-Accessories/coolAccessories/15-mens-watch-collection.webp",
-      import.meta.url,
-    ).href,
-    alt: "Men's Watch Collection",
-    link: "/category/accessories",
-  },
-],
+  // Accessories Page - CoolAccessories
+  coolAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/01-sunglasses.webp",
+        import.meta.url,
+      ).href,
+      alt: "Sunglasses",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/02-jhumkas.webp",
+        import.meta.url,
+      ).href,
+      alt: "Jhumkas",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/03-trolley-bags.webp",
+        import.meta.url,
+      ).href,
+      alt: "Trolley Bags",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/04-bangles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Bangles",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/05-trendy-chains.webp",
+        import.meta.url,
+      ).href,
+      alt: "Trendy Chains",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/06-handbags.webp",
+        import.meta.url,
+      ).href,
+      alt: "Handbags",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/07-backpacks.webp",
+        import.meta.url,
+      ).href,
+      alt: "Backpacks",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/08-earrings.webp",
+        import.meta.url,
+      ).href,
+      alt: "Earrings",
+      link: "/category/accessories",
+    },
+    {
+      id: 9,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/09-mens-watches.webp",
+        import.meta.url,
+      ).href,
+      alt: "Men's Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 10,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/10-belt-wallet.webp",
+        import.meta.url,
+      ).href,
+      alt: "Belt Wallet",
+      link: "/category/accessories",
+    },
+    {
+      id: 11,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/11-analog-watches.webp",
+        import.meta.url,
+      ).href,
+      alt: "Analog Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 12,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/12-digital-watches.webp",
+        import.meta.url,
+      ).href,
+      alt: "Digital Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 13,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/13-luxury-watches.webp",
+        import.meta.url,
+      ).href,
+      alt: "Luxury Watches",
+      link: "/category/accessories",
+    },
+    {
+      id: 14,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/14-school-backpacks.webp",
+        import.meta.url,
+      ).href,
+      alt: "School Backpacks",
+      link: "/category/accessories",
+    },
+    {
+      id: 15,
+      image: new URL(
+        "../assets/images/03-Accessories/coolAccessories/15-mens-watch-collection.webp",
+        import.meta.url,
+      ).href,
+      alt: "Men's Watch Collection",
+      link: "/category/accessories",
+    },
+  ],
 
-// Accessories Page - Fashion Essentials
-fashionEssentials: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/01-caps-hats.png",
-      import.meta.url,
-    ).href,
-    alt: "Caps and Hats",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/02-ankle-socks.png",
-      import.meta.url,
-    ).href,
-    alt: "Ankle Socks",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/03-winter-gloves.png",
-      import.meta.url,
-    ).href,
-    alt: "Winter Gloves",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/04-bandanas.png",
-      import.meta.url,
-    ).href,
-    alt: "Bandanas",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/05-scarves.png",
-      import.meta.url,
-    ).href,
-    alt: "Scarves",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/06-handkerchiefs.png",
-      import.meta.url,
-    ).href,
-    alt: "Handkerchiefs",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/07-headbands.png",
-      import.meta.url,
-    ).href,
-    alt: "Headbands",
-    link: "/category/accessories",
-  },
-  {
-    id: 8,
-    image: new URL(
-      "../assets/images/03-Accessories/fashionEssentials/08-hair-bands.png",
-      import.meta.url,
-    ).href,
-    alt: "Hair Bands",
-    link: "/category/accessories",
-  },
-],
+  // Accessories Page - Fashion Essentials
+  fashionEssentials: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/01-caps-hats.png",
+        import.meta.url,
+      ).href,
+      alt: "Caps and Hats",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/02-ankle-socks.png",
+        import.meta.url,
+      ).href,
+      alt: "Ankle Socks",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/03-winter-gloves.png",
+        import.meta.url,
+      ).href,
+      alt: "Winter Gloves",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/04-bandanas.png",
+        import.meta.url,
+      ).href,
+      alt: "Bandanas",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/05-scarves.png",
+        import.meta.url,
+      ).href,
+      alt: "Scarves",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/06-handkerchiefs.png",
+        import.meta.url,
+      ).href,
+      alt: "Handkerchiefs",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/07-headbands.png",
+        import.meta.url,
+      ).href,
+      alt: "Headbands",
+      link: "/category/accessories",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/03-Accessories/fashionEssentials/08-hair-bands.png",
+        import.meta.url,
+      ).href,
+      alt: "Hair Bands",
+      link: "/category/accessories",
+    },
+  ],
 
-// Accessories Page - groomingAccessories
-groomingAccessories: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/01-shaving-kits.png",
-      import.meta.url,
-    ).href,
-    alt: "Shaving Kits",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/02-makeup-mirrors.png",
-      import.meta.url,
-    ).href,
-    alt: "Makeup Mirrors",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/03-nail-care-kits.png",
-      import.meta.url,
-    ).href,
-    alt: "Nail Care Kits",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/04-hair-brushes.png",
-      import.meta.url,
-    ).href,
-    alt: "Hair Brushes",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/05-toiletry-bags.png",
-      import.meta.url,
-    ).href,
-    alt: "Toiletry Bags",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/06-travel-grooming-kits.png",
-      import.meta.url,
-    ).href,
-    alt: "Travel Grooming Kits",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/groomingAccessories/07-beard-combs.png",
-      import.meta.url,
-    ).href,
-    alt: "Beard Combs",
-    link: "/category/accessories",
-  },
-],
+  // Accessories Page - groomingAccessories
+  groomingAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/01-shaving-kits.png",
+        import.meta.url,
+      ).href,
+      alt: "Shaving Kits",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/02-makeup-mirrors.png",
+        import.meta.url,
+      ).href,
+      alt: "Makeup Mirrors",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/03-nail-care-kits.png",
+        import.meta.url,
+      ).href,
+      alt: "Nail Care Kits",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/04-hair-brushes.png",
+        import.meta.url,
+      ).href,
+      alt: "Hair Brushes",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/05-toiletry-bags.png",
+        import.meta.url,
+      ).href,
+      alt: "Toiletry Bags",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/06-travel-grooming-kits.png",
+        import.meta.url,
+      ).href,
+      alt: "Travel Grooming Kits",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/groomingAccessories/07-beard-combs.png",
+        import.meta.url,
+      ).href,
+      alt: "Beard Combs",
+      link: "/category/accessories",
+    },
+  ],
 
-// Accessories Page - Office Work Accessories
-officeWorkAccessories: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/01-pen-holders.png",
-      import.meta.url,
-    ).href,
-    alt: "Pen Holders",
-    link: "/category/accessories",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/02-document-folders.png",
-      import.meta.url,
-    ).href,
-    alt: "Document Folders",
-    link: "/category/accessories",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/03-mouse-pads.png",
-      import.meta.url,
-    ).href,
-    alt: "Mouse Pads",
-    link: "/category/accessories",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/04-desk-organizers.png",
-      import.meta.url,
-    ).href,
-    alt: "Desk Organizers",
-    link: "/category/accessories",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/05-id-card-holders.png",
-      import.meta.url,
-    ).href,
-    alt: "ID Card Holders",
-    link: "/category/accessories",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/06-business-card-holders.png",
-      import.meta.url,
-    ).href,
-    alt: "Business Card Holders",
-    link: "/category/accessories",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/03-Accessories/officeWorkAccessories/07-laptop-sleeves.png",
-      import.meta.url,
-    ).href,
-    alt: "Laptop Sleeves",
-    link: "/category/accessories",
-  },
-],
+  // Accessories Page - Office Work Accessories
+  officeWorkAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/01-pen-holders.png",
+        import.meta.url,
+      ).href,
+      alt: "Pen Holders",
+      link: "/category/accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/02-document-folders.png",
+        import.meta.url,
+      ).href,
+      alt: "Document Folders",
+      link: "/category/accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/03-mouse-pads.png",
+        import.meta.url,
+      ).href,
+      alt: "Mouse Pads",
+      link: "/category/accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/04-desk-organizers.png",
+        import.meta.url,
+      ).href,
+      alt: "Desk Organizers",
+      link: "/category/accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/05-id-card-holders.png",
+        import.meta.url,
+      ).href,
+      alt: "ID Card Holders",
+      link: "/category/accessories",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/06-business-card-holders.png",
+        import.meta.url,
+      ).href,
+      alt: "Business Card Holders",
+      link: "/category/accessories",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/03-Accessories/officeWorkAccessories/07-laptop-sleeves.png",
+        import.meta.url,
+      ).href,
+      alt: "Laptop Sleeves",
+      link: "/category/accessories",
+    },
+  ],
 
-// Books - Fiction
-fiction: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/fiction/01-Adventure.webp",
-      import.meta.url,
-    ).href,
-    alt: "Adventure",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/fiction/02-Romance.webp",
-      import.meta.url,
-    ).href,
-    alt: "Romance",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/fiction/03-Mystery-thriller.webp",
-      import.meta.url,
-    ).href,
-    alt: "Mystery and Thriller",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/fiction/04-Fantasy.webp",
-      import.meta.url,
-    ).href,
-    alt: "Fantasy",
-    link: "/category/books",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/12-Books/fiction/05-Historical.webp",
-      import.meta.url,
-    ).href,
-    alt: "Historical",
-    link: "/category/books",
-  },
-],
+  // Books - Fiction
+  fiction: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/fiction/01-Adventure.webp",
+        import.meta.url,
+      ).href,
+      alt: "Adventure",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/fiction/02-Romance.webp",
+        import.meta.url,
+      ).href,
+      alt: "Romance",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/fiction/03-Mystery-thriller.webp",
+        import.meta.url,
+      ).href,
+      alt: "Mystery and Thriller",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/fiction/04-Fantasy.webp",
+        import.meta.url,
+      ).href,
+      alt: "Fantasy",
+      link: "/category/books",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/12-Books/fiction/05-Historical.webp",
+        import.meta.url,
+      ).href,
+      alt: "Historical",
+      link: "/category/books",
+    },
+  ],
 
-// Books - Non Fiction
-nonFiction: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/nonFiction/01-Self-help.webp",
-      import.meta.url,
-    ).href,
-    alt: "Self Help",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/nonFiction/02-Magazines.webp",
-      import.meta.url,
-    ).href,
-    alt: "Magazines",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/nonFiction/03-Blographles.webp",
-      import.meta.url,
-    ).href,
-    alt: "Biographies",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/nonFiction/04-Business.webp",
-      import.meta.url,
-    ).href,
-    alt: "Business",
-    link: "/category/books",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/12-Books/nonFiction/05-Health-fitness.webp",
-      import.meta.url,
-    ).href,
-    alt: "Health and Fitness",
-    link: "/category/books",
-  },
-],
+  // Books - Non Fiction
+  nonFiction: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/nonFiction/01-Self-help.webp",
+        import.meta.url,
+      ).href,
+      alt: "Self Help",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/nonFiction/02-Magazines.webp",
+        import.meta.url,
+      ).href,
+      alt: "Magazines",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/nonFiction/03-Blographles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Biographies",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/nonFiction/04-Business.webp",
+        import.meta.url,
+      ).href,
+      alt: "Business",
+      link: "/category/books",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/12-Books/nonFiction/05-Health-fitness.webp",
+        import.meta.url,
+      ).href,
+      alt: "Health and Fitness",
+      link: "/category/books",
+    },
+  ],
 
-// Books - Banner
+  // Books - Banner
   booksBanners: [
     {
       id: 1,
@@ -3818,211 +3818,384 @@ nonFiction: [
     },
   ],
 
-// Books - Kids Faves
-kidsFaves: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/kidsFaves/01-0-2.webp",
-      import.meta.url,
-    ).href,
-    alt: "Kids Books 0-2 Years",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/kidsFaves/02-3-5.webp",
-      import.meta.url,
-    ).href,
-    alt: "Kids Books 3-5 Years",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/kidsFaves/03-6-8.webp",
-      import.meta.url,
-    ).href,
-    alt: "Kids Books 6-8 Years",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/kidsFaves/04-9-12.webp",
-      import.meta.url,
-    ).href,
-    alt: "Kids Books 9-12 Years",
-    link: "/category/books",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/12-Books/kidsFaves/05-Teen & young.webp",
-      import.meta.url,
-    ).href,
-    alt: "Teen and Young Adult Books",
-    link: "/category/books",
-  },
-],
+  // Books - Kids Faves
+  kidsFaves: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/kidsFaves/01-0-2.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Books 0-2 Years",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/kidsFaves/02-3-5.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Books 3-5 Years",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/kidsFaves/03-6-8.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Books 6-8 Years",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/kidsFaves/04-9-12.webp",
+        import.meta.url,
+      ).href,
+      alt: "Kids Books 9-12 Years",
+      link: "/category/books",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/12-Books/kidsFaves/05-Teen & young.webp",
+        import.meta.url,
+      ).href,
+      alt: "Teen and Young Adult Books",
+      link: "/category/books",
+    },
+  ],
 
-// Books - Hot Off The Press
-hotOffThePress: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/01-taiwan-travelogue.webp",
-      import.meta.url,
-    ).href,
-    alt: "Taiwan Travelogue",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/02-heart-lover.webp",
-      import.meta.url,
-    ).href,
-    alt: "Heart Lover",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/03-humans-first.webp",
-      import.meta.url,
-    ).href,
-    alt: "Humans First",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/04-whistler.webp",
-      import.meta.url,
-    ).href,
-    alt: "Whistler",
-    link: "/category/books",
-  },
-  {
-    id: 5,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/05-secret-eligibles.webp",
-      import.meta.url,
-    ).href,
-    alt: "Secret Eligibles",
-    link: "/category/books",
-  },
-  {
-    id: 6,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/06-yesteryear.webp",
-      import.meta.url,
-    ).href,
-    alt: "Yesteryear",
-    link: "/category/books",
-  },
-  {
-    id: 7,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/07-unbothered.webp",
-      import.meta.url,
-    ).href,
-    alt: "Unbothered",
-    link: "/category/books",
-  },
-  {
-    id: 8,
-    image: new URL(
-      "../assets/images/12-Books/hotOffThePress/08-could-have-been-her.webp",
-      import.meta.url,
-    ).href,
-    alt: "Could Have Been Her",
-    link: "/category/books",
-  },
-],
+  // Books - Hot Off The Press
+  hotOffThePress: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/01-taiwan-travelogue.webp",
+        import.meta.url,
+      ).href,
+      alt: "Taiwan Travelogue",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/02-heart-lover.webp",
+        import.meta.url,
+      ).href,
+      alt: "Heart Lover",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/03-humans-first.webp",
+        import.meta.url,
+      ).href,
+      alt: "Humans First",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/04-whistler.webp",
+        import.meta.url,
+      ).href,
+      alt: "Whistler",
+      link: "/category/books",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/05-secret-eligibles.webp",
+        import.meta.url,
+      ).href,
+      alt: "Secret Eligibles",
+      link: "/category/books",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/06-yesteryear.webp",
+        import.meta.url,
+      ).href,
+      alt: "Yesteryear",
+      link: "/category/books",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/07-unbothered.webp",
+        import.meta.url,
+      ).href,
+      alt: "Unbothered",
+      link: "/category/books",
+    },
+    {
+      id: 8,
+      image: new URL(
+        "../assets/images/12-Books/hotOffThePress/08-could-have-been-her.webp",
+        import.meta.url,
+      ).href,
+      alt: "Could Have Been Her",
+      link: "/category/books",
+    },
+  ],
 
-// Books - India's Exam Library
-indiasExamLibrary: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/india'sExamLibrary/01-UPSC-Civilservices.webp",
-      import.meta.url,
-    ).href,
-    alt: "UPSC and Civil Services",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/india'sExamLibrary/02-Engineering.webp",
-      import.meta.url,
-    ).href,
-    alt: "Engineering Books",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/india'sExamLibrary/03-Class-10Books.webp",
-      import.meta.url,
-    ).href,
-    alt: "Class 10 Books",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/india'sExamLibrary/04-MedicalEntrance.webp",
-      import.meta.url,
-    ).href,
-    alt: "Medical Entrance Books",
-    link: "/category/books",
-  },
-],
+  // Books - India's Exam Library
+  indiasExamLibrary: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/india'sExamLibrary/01-UPSC-Civilservices.webp",
+        import.meta.url,
+      ).href,
+      alt: "UPSC and Civil Services",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/india'sExamLibrary/02-Engineering.webp",
+        import.meta.url,
+      ).href,
+      alt: "Engineering Books",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/india'sExamLibrary/03-Class-10Books.webp",
+        import.meta.url,
+      ).href,
+      alt: "Class 10 Books",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/india'sExamLibrary/04-MedicalEntrance.webp",
+        import.meta.url,
+      ).href,
+      alt: "Medical Entrance Books",
+      link: "/category/books",
+    },
+  ],
 
-// Books - For All Degrees
-forAllDegrees: [
-  {
-    id: 1,
-    image: new URL(
-      "../assets/images/12-Books/forAllDegrees/01-MedicineAndNursing.webp",
-      import.meta.url,
-    ).href,
-    alt: "Medicine and Nursing",
-    link: "/category/books",
-  },
-  {
-    id: 2,
-    image: new URL(
-      "../assets/images/12-Books/forAllDegrees/02-Law.webp",
-      import.meta.url,
-    ).href,
-    alt: "Law Books",
-    link: "/category/books",
-  },
-  {
-    id: 3,
-    image: new URL(
-      "../assets/images/12-Books/forAllDegrees/03-Finance.webp",
-      import.meta.url,
-    ).href,
-    alt: "Finance Books",
-    link: "/category/books",
-  },
-  {
-    id: 4,
-    image: new URL(
-      "../assets/images/12-Books/forAllDegrees/04-Engineering.webp",
-      import.meta.url,
-    ).href,
-    alt: "Engineering Books",
-    link: "/category/books",
-  },
-],
+  // Books - For All Degrees
+  forAllDegrees: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/12-Books/forAllDegrees/01-MedicineAndNursing.webp",
+        import.meta.url,
+      ).href,
+      alt: "Medicine and Nursing",
+      link: "/category/books",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/12-Books/forAllDegrees/02-Law.webp",
+        import.meta.url,
+      ).href,
+      alt: "Law Books",
+      link: "/category/books",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/12-Books/forAllDegrees/03-Finance.webp",
+        import.meta.url,
+      ).href,
+      alt: "Finance Books",
+      link: "/category/books",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/12-Books/forAllDegrees/04-Engineering.webp",
+        import.meta.url,
+      ).href,
+      alt: "Engineering Books",
+      link: "/category/books",
+    },
+  ],
 
-}
+  // Gaming Page - Top Gaming Controller
+  topGamingControllers: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/01-Ones.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ones Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/02-Lumora.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Lumora Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/03-Surge.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "Surge Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/04-GP400.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "GP400 Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/05-BattleDragon.webp.webp",
+        import.meta.url,
+      ).href,
+      alt: "BattleDragon Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/topGamingControllers/06-Nexus Wireless.webp",
+        import.meta.url,
+      ).href,
+      alt: "Nexus Wireless Gaming Controller",
+      link: "/category/gaming-controllers",
+    },
+  ],
+
+  // Gaming Page - Power Up - Charging Stations
+  powerUpChargingStation: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/01-Dock5.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dock5 Charging Station",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/02-RGB-Dock.webp",
+        import.meta.url,
+      ).href,
+      alt: "RGB Dock",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/03-Dual-Charger.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dual Charger",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/04-Charging-Dock.webp",
+        import.meta.url,
+      ).href,
+      alt: "Charging Dock",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/05-RGB-Stand.webp",
+        import.meta.url,
+      ).href,
+      alt: "RGB Stand",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 6,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/06-PS5SC.webp",
+        import.meta.url,
+      ).href,
+      alt: "PS5 Charging Station",
+      link: "/category/charging-stations",
+    },
+    {
+      id: 7,
+      image: new URL(
+        "../assets/images/13-Gaming/powerUp-ChargingStation/07-Dock10-RGB.webp",
+        import.meta.url,
+      ).href,
+      alt: "Dock10 RGB",
+      link: "/category/charging-stations",
+    },
+  ],
+
+  // Gaming Page - Mobile Arsenal - Accessories
+  mobileArsenalAccessories: [
+    {
+      id: 1,
+      image: new URL(
+        "../assets/images/13-Gaming/mobileArsenal-Accessories/01-Ice-20.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ice 20",
+      link: "/category/mobile-gaming-accessories",
+    },
+    {
+      id: 2,
+      image: new URL(
+        "../assets/images/13-Gaming/mobileArsenal-Accessories/02-Hailstone-SenseAI.webp",
+        import.meta.url,
+      ).href,
+      alt: "Hailstone SenseAI",
+      link: "/category/mobile-gaming-accessories",
+    },
+    {
+      id: 3,
+      image: new URL(
+        "../assets/images/13-Gaming/mobileArsenal-Accessories/03-GS-SF-02.webp",
+        import.meta.url,
+      ).href,
+      alt: "GS SF 02",
+      link: "/category/mobile-gaming-accessories",
+    },
+    {
+      id: 4,
+      image: new URL(
+        "../assets/images/13-Gaming/mobileArsenal-Accessories/04-Ice-10.webp",
+        import.meta.url,
+      ).href,
+      alt: "Ice 10",
+      link: "/category/mobile-gaming-accessories",
+    },
+    {
+      id: 5,
+      image: new URL(
+        "../assets/images/13-Gaming/mobileArsenal-Accessories/05-IceDot-MagV1.webp",
+        import.meta.url,
+      ).href,
+      alt: "IceDot MagV1",
+      link: "/category/mobile-gaming-accessories",
+    },
+  ],
+};
 
 export default topDeals;
