@@ -18,12 +18,15 @@ import Login from "./pages/Login";
 import Groceries from "./pages/Groceries";
 
 import MapTest from "./components/Location/MapTest";
+import ScrollToTop from "./components/layout/ScrollToTop";
 
 import NammaCartLayout from "./components/layout/NammaCartLayout";
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
+
       <Routes>
         {/* ================= NAMMACART ================= */}
 

@@ -45,6 +45,10 @@
   margin: 18px auto 24px;
 }
 
+.home-price-drop {
+  padding-top: 40px;
+}
+
 /* ==========================================================================
    03. BRANDS IN SPOTLIGHT
    ========================================================================== */
@@ -102,7 +106,8 @@
   width: 100%;
   max-width: var(--home-content-width, 1300px);
   margin: 20px auto;
-  padding: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
 .home-luxe-link {

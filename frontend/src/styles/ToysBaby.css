@@ -46,7 +46,7 @@
 
 .top-main-banner {
   display: block;
-  width: calc(100% - 810px);
+  width: calc(100% - 388px);
   max-width: var(--toys-baby-content-width, 1300px);
   height: auto;
   margin: 0 auto;

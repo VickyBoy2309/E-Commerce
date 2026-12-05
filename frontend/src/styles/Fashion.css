@@ -246,6 +246,46 @@
   }
 }
 
+.womens-wear-section .top-deals__slider {
+  width: calc(1300px - 0px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.mens-wear-section .top-deals__slider {
+  width: calc(1300px - 0px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.kids-wear-section .top-deals__slider {
+  width: calc(1300px - 0px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.footwear-section .top-deals__slider {
+  width: calc(1300px - 0px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.under599-section .top-deals__slider {
+  width: calc(1300px - 0px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
 /* =========================================================
    07.2 MOBILE RESPONSIVE
    Screens: 480px and below

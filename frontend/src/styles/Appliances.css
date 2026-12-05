@@ -92,10 +92,11 @@
 
 .bbd-special-banner {
   display: block;
-  width: calc(100% - 810px);
+  width: calc(100% - 388px);
   max-width: 1300px;
   height: auto;
   margin: 0 auto;
+  margin-bottom: -60px;
   object-fit: contain;
   box-sizing: border-box;
 }

@@ -69,7 +69,7 @@ export default function Home() {
       <MobilesDeals
         title="Price Drop"
         products={mobilesDeals.priceDrop}
-        className="price-drop"
+        className="home-price-drop"
       />
 
       <section className="brands-in-spotlight">
