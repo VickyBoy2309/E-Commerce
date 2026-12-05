@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+import { Link } from "react-router-dom";
 
 // Slideshow Banner Imports
 import PromoSlider from "../components/layout/PromoSlider.jsx";
@@ -29,19 +29,23 @@ export default function Accessories() {
       {/* Category Navigation */}
       <CategoryNav categories={categoryNav.accessories} />
 
-      <TopDeals title="Men's Accessories" products={topDeals.mensAccessories} />
+      <TopDeals
+        title="Men's Accessories"
+        products={topDeals.mensAccessories}
+        className="mens-accessories"
+      />
 
-
-      <TopDeals title="Women's Accessories" products={topDeals.womensAccessories}  />
       <TopDeals
         title="Women's Accessories"
         products={topDeals.womensAccessories}
+        className="womens-accessories"
       />
 
       <TopDeals
         title="Jewellery & Ornaments"
         products={topDeals.jewelleryAndOrnaments}
         backgroundImage={jewelleryBackground}
+        className="jewellery-ornaments-section"
       />
 
       {/* Price Surprise Store */}
@@ -75,28 +79,32 @@ export default function Accessories() {
       <TopDeals
         title="Travel Accessories"
         products={topDeals.travelAccessories}
+        className="travel-accessories"
       />
 
       <TopDeals
         title="Cool Accessories"
         products={topDeals.coolAccessories}
+        className="cool-accessories"
       />
 
       <TopDeals
         title="Fashion Essentials"
         products={topDeals.fashionEssentials}
+        className="fashion-essentials"
       />
 
       <TopDeals
         title="Grooming Accessories"
         products={topDeals.groomingAccessories}
+        className="grooming-accessories"
       />
 
       <TopDeals
         title="Office Work Accessories"
         products={topDeals.officeWorkAccessories}
+        className="office-accessories"
       />
-
     </main>
   );
 }

@@ -1,8 +1,19 @@
-/* ========================================
-   NAMMACART - FURNITURE PAGE
-======================================== */
+/* ==========================================================================
+   NAMMACART — FURNITURE PAGE
+   Organized production stylesheet
+   Order: Foundations → Page sections → Responsive overrides
+   ========================================================================== */
+
+/* ==========================================================================
+   01. FOUNDATIONS
+   ========================================================================== */
 
 .furniture-page {
+  --furniture-content-width: 1300px;
+  --furniture-text: #222222;
+  --furniture-accent: #ce1622;
+  --furniture-transition: 0.25s ease;
+
   width: 100%;
   min-width: 0;
   margin: 0;
@@ -10,21 +21,33 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   PROMOTIONAL SLIDESHOW
-======================================== */
-
-.furniture-page .promo-slider {
-  width: calc(100% - 40px);
-  max-width: 1300px;
-  margin: 18px auto 24px;
+.furniture-page *,
+.furniture-page *::before,
+.furniture-page *::after {
   box-sizing: border-box;
 }
 
-/* Deals On Bulk Orders Banner */
+.furniture-page img {
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   02. PROMOTIONAL SLIDESHOW
+   ========================================================================== */
+
+.furniture-page .promo-slider {
+  width: calc(100% - 40px);
+  max-width: var(--furniture-content-width);
+  margin: 18px auto 24px;
+}
+
+/* ==========================================================================
+   03. DEALS ON BULK ORDERS BANNER
+   ========================================================================== */
+
 .main-deals-on-bulk-orders {
   width: 100%;
-  max-width: 1300px;
+  max-width: var(--furniture-content-width, 1300px);
   margin: 0 auto;
   padding: 0;
   box-sizing: border-box;
@@ -37,88 +60,64 @@
   object-fit: contain;
 }
 
-/* Top 20 Crazy Deals - Background */
+/* ==========================================================================
+   04. TOP 20 CRAZY DEALS
+   ========================================================================== */
+
 .furniture-page .furniture-top-crazy-deals {
-  background-color: #ce1622;
+  background-color: var(--furniture-accent, #ce1622);
 }
 
-/* ========================================
-   FURNITURE - BUDGET WONDERS
-======================================== */
+/* ==========================================================================
+   05. FURNITURE BUDGET WONDERS
+   ========================================================================== */
 
-.furniture-budget-wonders {
-  display: grid;
-  grid-template-columns: repeat(3, 213px);
-  gap: 24px 26px;
-
-  width: 100%;
-  max-width: 1300px;
-
-  margin: 25px auto;
-  padding: 0 5px;
-
-  box-sizing: border-box;
-}
-
-/* Individual Images */
-.furniture-budget-wonders img {
-  display: block;
-
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-
-  object-fit: cover;
-
-  border-radius: 12px;
-  cursor: pointer;
-}
-
-/* ========================================
-   BUDGET WONDERS TITLE
-======================================== */
-
+/* Section wrapper and heading. */
 .furniture-budget-wonders-section {
   width: 100%;
-  max-width: 1300px;
+  max-width: var(--furniture-content-width, 1300px);
   margin: 25px auto;
-  padding: 0 5px;
+  padding: 0;
+  transform: translateX(-3px);
   box-sizing: border-box;
 }
 
 .furniture-budget-wonders-title {
-  font-size: 26px;
+  margin: 0 0 20px;
+  color: var(--furniture-text, #222222);
+  font-size: 24px;
   font-weight: 700;
-  color: #222;
-  margin: 0 0 20px 0;
   text-align: left;
 }
 
-/* ========================================
-   BUDGET WONDERS IMAGES
-======================================== */
-
+/* Budget wonders image grid. */
 .furniture-budget-wonders {
   display: grid;
   grid-template-columns: repeat(3, 213px);
   gap: 24px 26px;
   width: 100%;
+  max-width: var(--furniture-content-width, 1300px);
+  margin: 25px auto;
+  padding: 0 5px;
+  box-sizing: border-box;
 }
 
 .furniture-budget-wonders img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
   height: auto;
-  object-fit: cover;
+  aspect-ratio: 1 / 1;
   border-radius: 12px;
+  object-fit: cover;
   cursor: pointer;
 }
 
-/* ========================================
-   LAPTOP RESPONSIVE
-======================================== */
+/* ==========================================================================
+   06. RESPONSIVE OVERRIDES
+   Keep all breakpoint-specific rules in this final section.
+   ========================================================================== */
 
+/* Laptop layouts. */
 @media (max-width: 1024px) {
   .furniture-budget-wonders {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -127,43 +126,29 @@
   }
 }
 
-/* ========================================
-   TABLET RESPONSIVE
-======================================== */
-
+/* Tablets. */
 @media (max-width: 768px) {
   .furniture-budget-wonders {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
     width: 100%;
+    gap: 12px;
     padding: 0 15px;
   }
-}
 
-/* ========================================
-   MOBILE RESPONSIVE
-======================================== */
-
-@media (max-width: 480px) {
-  .furniture-budget-wonders {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    padding: 0 12px;
-  }
-}
-
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 768px) {
   .furniture-page .promo-slider {
     width: calc(100% - 24px);
     margin: 14px auto 20px;
   }
 }
 
+/* Mobile phones. */
 @media (max-width: 480px) {
+  .furniture-budget-wonders {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 0 12px;
+  }
+
   .furniture-page .promo-slider {
     width: calc(100% - 20px);
     margin: 10px auto 16px;

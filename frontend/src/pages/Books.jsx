@@ -62,10 +62,18 @@ export default function Books() {
       />
 
       {/* Kids Faves */}
-      <TopDeals title="Kids Faves" products={topDeals.kidsFaves} />
+      <TopDeals
+        title="Kids Faves"
+        products={topDeals.kidsFaves}
+        className="kids-faves-section"
+      />
 
       {/* Hot Off The Press */}
-      <TopDeals title="Hot Off The Press" products={topDeals.hotOffThePress} />
+      <TopDeals
+        title="Hot Off The Press"
+        products={topDeals.hotOffThePress}
+        className="hot-off-the-press"
+      />
 
       {/* Shop By Language */}
       <section className="shop-by-language">
@@ -120,12 +128,7 @@ export default function Books() {
       />
 
       {/* For All Degrees */}
-      <TopDeals
-        title="For All Degrees"
-        products={topDeals.forAllDegrees}
-      />
-
+      <TopDeals title="For All Degrees" products={topDeals.forAllDegrees} className="for-all-degrees"/>
     </main>
-    
   );
 }

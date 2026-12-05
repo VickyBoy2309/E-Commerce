@@ -1,8 +1,19 @@
-/* ========================================
-   NAMMACART - APPLIANCES PAGE
-======================================== */
+/* ==========================================================================
+   NAMMACART — APPLIANCES PAGE
+   Organized production stylesheet
+   Order: Foundations → Page sections → Shared interactions → Responsive
+   ========================================================================== */
+
+/* ==========================================================================
+   01. FOUNDATIONS
+   ========================================================================== */
 
 .appliances-page {
+  --appliances-content-width: 1300px;
+  --appliances-text: #111111;
+  --appliances-surface: #ffffff;
+  --appliances-transition: 0.25s ease;
+
   width: 100%;
   min-width: 0;
   margin: 0 auto;
@@ -10,73 +21,91 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   APPLIANCES PROMOTIONAL SLIDESHOW
-======================================== */
-
-.appliances-page .promo-slider {
-  width: calc(100% - 40px);
-  max-width: 1300px;
-  min-width: 0;
-  margin: 18px auto 24px;
+.appliances-page *,
+.appliances-page *::before,
+.appliances-page *::after {
   box-sizing: border-box;
 }
 
-/* ========================================
-   FOR EVERYDAY LIVING - WIDTH FIX
-======================================== */
+.appliances-page img {
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   02. PROMOTIONAL SLIDESHOW
+   ========================================================================== */
+
+.appliances-page .promo-slider {
+  width: calc(100% - 40px);
+  max-width: var(--appliances-content-width);
+  min-width: 0;
+  margin: 18px auto 24px;
+}
+
+/* ==========================================================================
+   03. FOR EVERYDAY LIVING — PRICE DROP WIDTH
+   ========================================================================== */
 
 #mobiles-premium-deals.mobiles-deals-section.price-drop {
   width: calc(100% - 40px);
-  max-width: 1300px;
+  max-width: var(--appliances-content-width);
   margin: 24px auto;
   box-sizing: border-box;
 }
 
-/* Any To Any Exchange */
+/* ==========================================================================
+   04. ANY-TO-ANY EXCHANGE
+   ========================================================================== */
+
 .any-to-any-exchange {
-  padding-top: 0px;
-  padding-bottom: -10px;
+  padding-top: 0;
+  padding-bottom: 0;
 }
 
-/* Reduce space between title and images */
 .any-to-any-exchange .title {
   margin-bottom: 12px;
 }
 
-/* Product images */
 .any-to-any-exchange img {
   display: block;
 }
 
+/* ==========================================================================
+   05. APPLIANCES PRICE DROP
+   ========================================================================== */
+
 .appliances-price-drop {
   width: 100%;
-  max-width: 1300px;
-  margin: 36px auto;
+  max-width: var(--appliances-content-width);
+  margin: 40px auto;
   box-sizing: border-box;
 }
 
-.bbd-special-banner {
-  display: block;
-  width: 100%;
-  max-width: 1300px;
-  height: auto;
-  object-fit: contain;
-  margin: 0 auto;
-}
-
+/* Television price-drop section spacing adjustment. */
 .appliances-televisions-price-drop {
   margin-top: -35px;
 }
 
-.appliances-price-drop {
-  margin-top: 40px;
+/* ==========================================================================
+   06. BIG BBD SPECIAL BANNER
+   ========================================================================== */
+
+.bbd-special-banner {
+  display: block;
+  width: calc(100% - 810px);
+  max-width: 1300px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  box-sizing: border-box;
 }
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
+/* ==========================================================================
+   07. RESPONSIVE OVERRIDES
+   Keep all breakpoint-specific rules in this final section.
+   ========================================================================== */
 
+/* Tablets and mobile devices. */
 @media (max-width: 768px) {
   .appliances-page .promo-slider {
     width: calc(100% - 24px);
@@ -84,6 +113,7 @@
   }
 }
 
+/* Narrow phones. */
 @media (max-width: 480px) {
   .appliances-page .promo-slider {
     width: calc(100% - 20px);

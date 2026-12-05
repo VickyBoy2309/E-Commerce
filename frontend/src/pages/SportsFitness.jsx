@@ -42,9 +42,9 @@ export default function SportsFitness() {
       />
 
       <MobilesDeals
-        title="Special For The Celebration"
+        title="Grand Brand Dhamaka"
         products={mobilesDeals.grandBrandDhamaka}
-        className="appliances-price-drop"
+        className="grand-brand-dhamaka"
       />
 
       <TopDeals
@@ -71,9 +71,9 @@ export default function SportsFitness() {
       </section>
 
       <MobilesDeals
-        title="Special For The Celebration"
+        title="Festive Premium Picks"
         products={mobilesDeals.festivePremiumPicks}
-        className="appliances-price-drop"
+        className="festive-premium-picks"
       />
 
       <section className="beauty-budget-combos">

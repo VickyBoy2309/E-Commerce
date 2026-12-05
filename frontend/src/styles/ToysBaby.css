@@ -1,8 +1,17 @@
-/* ========================================
-   NAMMACART - TOYS & BABY PAGE
-======================================== */
+/* ==========================================================================
+   NAMMACART — TOYS & BABY PAGE
+   Organized production stylesheet
+   Order: Foundations → Page sections → Shared interactions → Responsive
+   ========================================================================== */
+
+/* ==========================================================================
+   01. FOUNDATIONS
+   ========================================================================== */
 
 .toys-baby-page {
+  --toys-baby-content-width: 1300px;
+  --toys-baby-transition: 0.25s ease;
+
   width: 100%;
   min-width: 0;
   margin: 0 auto;
@@ -10,35 +19,83 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   TOYS & BABY PROMOTIONAL SLIDESHOW
-======================================== */
+.toys-baby-page *,
+.toys-baby-page *::before,
+.toys-baby-page *::after {
+  box-sizing: border-box;
+}
+
+.toys-baby-page img {
+  max-width: 100%;
+}
+
+/* ==========================================================================
+   02. PROMOTIONAL SLIDESHOW
+   ========================================================================== */
 
 .toys-baby-page .promo-slider {
   width: calc(100% - 40px);
-  max-width: 1300px;
+  max-width: var(--toys-baby-content-width);
   min-width: 0;
   margin: 18px auto 24px;
-  box-sizing: border-box;
 }
+
+/* ==========================================================================
+   03. TOP MAIN BANNER
+   ========================================================================== */
 
 .top-main-banner {
   display: block;
-  width: 100%;
-  max-width: 1300px;
+  width: calc(100% - 810px);
+  max-width: var(--toys-baby-content-width, 1300px);
   height: auto;
-  object-fit: contain;
   margin: 0 auto;
+  object-fit: contain;
   box-sizing: border-box;
 }
+
+/* ==========================================================================
+   04. TOY & BABY BUDGET COMBOS
+   ========================================================================== */
+
 .toy-baby-budget-combos-grid {
   background-color: #003da6;
 }
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
+/* ==========================================================================
+   05. GIFT FOR YOUR SIBLINGS
+   ========================================================================== */
 
+.gift-for-your-siblings {
+  padding-top: 90px;
+}
+
+/* ==========================================================================
+   06. SAVE ON POP CULTURE
+   ========================================================================== */
+
+.save-on-pop-culture {
+  padding-top: 60px;
+}
+
+.save-on-pop-culture-picks {
+  padding-top: 90px;
+}
+
+/* ==========================================================================
+   07. SPECIAL FOR THE CELEBRATION
+   ========================================================================== */
+
+.special-for-the-celebration {
+  padding-top: 50px;
+}
+
+/* ==========================================================================
+   08. RESPONSIVE OVERRIDES
+   Keep all breakpoint-specific rules in this final section.
+   ========================================================================== */
+
+/* Tablets and mobile devices. */
 @media (max-width: 768px) {
   .toys-baby-page .promo-slider {
     width: calc(100% - 24px);
@@ -46,6 +103,7 @@
   }
 }
 
+/* Narrow phones. */
 @media (max-width: 480px) {
   .toys-baby-page .promo-slider {
     width: calc(100% - 20px);

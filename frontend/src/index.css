@@ -26,6 +26,18 @@ html:has(.auth-layout) {
 }
 
 /* ========================================
+   GLOBAL WEBSITE CONTAINER
+======================================== */
+
+.website-container {
+  width: calc(100% - 40px);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* ========================================
    ROOT
 ======================================== */
 

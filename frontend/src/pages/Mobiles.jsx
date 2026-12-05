@@ -120,8 +120,12 @@ export default function Mobiles() {
       </div>
 
       <div className="unmiss-top-deals">
-        <TopDeals products={topDeals.mobilesUnmissDeals} />
+        <TopDeals
+          products={topDeals.mobilesUnmissDeals}
+          className="unmiss-top-deals-section"
+        />
       </div>
+
       <MobilesDeals
         title="Top Premium Deals"
         products={mobilesDeals.premiumDeals}

@@ -275,7 +275,7 @@
 }
 
 .unmiss-top-deals{
-  margin-top: -50px;
+  margin-top: -60px;
 }
 
 .mid-range-deals {
@@ -285,6 +285,13 @@
 .budget-deals {
   margin-top: 40px !important;
 }
+
+
+.unmiss-top-deals-section .top-deals__slider {
+  width: calc(100% + 30px);
+  margin-left: -15px;
+}
+
 
 /* ========================================
    RESPONSIVE DESIGN — TABLETS

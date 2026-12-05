@@ -1,6 +1,10 @@
-/* ========================================
+/* =========================================================
    NAMMACART - ACCESSORIES PAGE
-======================================== */
+   ========================================================= */
+
+/* =========================================================
+   01. GENERAL PAGE STYLES
+   ========================================================= */
 
 .accessories-page {
   width: 100%;
@@ -10,9 +14,9 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   ACCESSORIES PROMOTIONAL SLIDESHOW
-======================================== */
+/* =========================================================
+   02. ACCESSORIES PROMOTIONAL SLIDESHOW
+   ========================================================= */
 
 .accessories-page .promo-slider {
   width: calc(100% - 40px);
@@ -22,24 +26,30 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   PRICE SURPRISE STORE
-======================================== */
+/* =========================================================
+   03. PRICE SURPRISE STORE
+   ========================================================= */
+
+/* Section Container */
 
 .price-drop {
   width: 100%;
   max-width: 1300px;
   margin: 25px auto;
-  padding: 0 15px;
+  padding: 0 0px;
   box-sizing: border-box;
 }
 
+/* Section Title */
+
 .price-drop h2 {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 700;
   margin-bottom: 20px;
   color: #111;
 }
+
+/* Price Drop Images Grid */
 
 .price-drop-images {
   display: grid;
@@ -47,12 +57,16 @@
   gap: 15px;
 }
 
+/* Individual Cards */
+
 .price-drop-card {
   display: block;
   width: 100%;
   overflow: hidden;
   border-radius: 14px;
 }
+
+/* Card Images */
 
 .price-drop-card img {
   display: block;
@@ -62,20 +76,214 @@
   transition: transform 0.3s ease;
 }
 
-.price-drop-card:hover img .price-drop-card img{
-  transform: scale(1.02);  
+/* Hover Effect */
+
+.price-drop-card:hover img .price-drop-card img {
+  transform: scale(1.02);
 }
 
-/* Tablet */
+/* =========================================================
+   04. MEN'S ACCESSORIES
+   ========================================================= */
+
+.mens-accessories {
+  margin-top: -10px;
+}
+
+/* Product Slider */
+
+.mens-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.mens-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   05. WOMEN'S ACCESSORIES
+   ========================================================= */
+
+.womens-accessories {
+  margin-top: -20px;
+}
+
+/* Product Slider */
+
+.womens-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.womens-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   06. JEWELLERY & ORNAMENTS
+   ========================================================= */
+
+.jewellery-ornaments-section {
+  margin-top: -20px;
+}
+
+/* =========================================================
+   07. TRAVEL ACCESSORIES
+   ========================================================= */
+
+.travel-accessories {
+  margin-top: 0;
+}
+
+/* Product Slider */
+
+.travel-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.travel-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   08. COOL ACCESSORIES
+   ========================================================= */
+
+.cool-accessories {
+  margin-top: -40px;
+}
+
+/* Product Slider */
+
+.cool-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.cool-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   09. FASHION ESSENTIALS
+   ========================================================= */
+
+.fashion-essentials {
+  margin-top: -30px;
+}
+
+/* Product Slider */
+
+.fashion-essentials .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.fashion-essentials .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   10. GROOMING ACCESSORIES
+   ========================================================= */
+
+.grooming-accessories {
+  margin-top: -30px;
+}
+
+/* Product Slider */
+
+.grooming-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.grooming-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   11. OFFICE ACCESSORIES
+   ========================================================= */
+
+.office-accessories {
+  margin-top: -30px;
+}
+
+/* Product Slider */
+
+.office-accessories .top-deals__slider {
+  width: calc(100% + 24px);
+  margin-left: -12px;
+  margin-top: -24px;
+}
+
+/* Product Track */
+
+.office-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   12. RESPONSIVE DESIGN
+   ========================================================= */
+
+/* =========================================================
+   12.1 TABLET RESPONSIVE
+   Screens: 900px and below
+   ========================================================= */
+
 @media (max-width: 900px) {
+  /* Price Surprise Store */
+
   .price-drop-images {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
   }
 }
 
-/* Mobile */
+/* =========================================================
+   12.2 TABLET / SMALL LAPTOP RESPONSIVE
+   Screens: 768px and below
+   ========================================================= */
+
+@media (max-width: 768px) {
+  /* Promotional Slideshow */
+
+  .accessories-page .promo-slider {
+    width: calc(100% - 24px);
+    margin: 14px auto 20px;
+  }
+}
+
+/* =========================================================
+   12.3 MOBILE RESPONSIVE
+   Screens: 600px and below
+   ========================================================= */
+
 @media (max-width: 600px) {
+  /* Price Surprise Store */
+
   .price-drop h2 {
     font-size: 21px;
   }
@@ -86,18 +294,14 @@
   }
 }
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 768px) {
-  .accessories-page .promo-slider {
-    width: calc(100% - 24px);
-    margin: 14px auto 20px;
-  }
-}
+/* =========================================================
+   12.4 SMALL MOBILE
+   Screens: 480px and below
+   ========================================================= */
 
 @media (max-width: 480px) {
+  /* Promotional Slideshow */
+
   .accessories-page .promo-slider {
     width: calc(100% - 20px);
     margin: 10px auto 16px;

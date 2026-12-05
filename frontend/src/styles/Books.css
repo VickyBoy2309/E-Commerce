@@ -1,5 +1,10 @@
 /* ========================================
    NAMMACART - BOOKS PAGE
+   Organized and consolidated stylesheet
+======================================== */
+
+/* ========================================
+   1. PAGE FOUNDATION
 ======================================== */
 
 .books-page {
@@ -11,7 +16,7 @@
 }
 
 /* ========================================
-   BOOKS PROMOTIONAL SLIDESHOW
+   2. PROMOTIONAL SLIDESHOW
 ======================================== */
 
 .books-page .promo-slider {
@@ -22,31 +27,30 @@
   box-sizing: border-box;
 }
 
-
 /* ========================================
-   SHOP BY LANGUAGE
+   3. SHOP BY LANGUAGE
 ======================================== */
 
 .books-page .shop-by-language {
   width: calc(100% - 64px);
   max-width: 1300px;
-  margin: 25px auto 30px;
+  margin: -10px auto 30px;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Section Heading */
+/* Section heading */
 
 .books-page .shop-by-language h2 {
+  margin: 0 0 17px;
+  padding: 0;
+  color: #111;
   font-size: 28px;
   font-weight: 600;
-  color: #111;
-  margin: 0 0 17px 0;
-  padding: 0;
   line-height: 1.2;
 }
 
-/* Language Grid */
+/* Language grid */
 
 .books-page .shop-by-language-grid {
   display: grid;
@@ -56,7 +60,7 @@
   align-items: stretch;
 }
 
-/* Language Cards */
+/* Language cards */
 
 .books-page .shop-by-language-card {
   display: block;
@@ -64,31 +68,66 @@
   min-width: 0;
   overflow: hidden;
   border-radius: 20px;
-  text-decoration: none;
   aspect-ratio: 0.88;
+  text-decoration: none;
 }
 
-/* Language Images */
+/* Language images */
 
 .books-page .shop-by-language-card img {
   display: block;
   width: 100%;
   height: 100%;
+  border-radius: 20px;
   object-fit: cover;
   object-position: center;
-  border-radius: 20px;
   transition: transform 0.3s ease;
 }
 
-/* Hover Effect */
+/* Language card hover */
 
 .books-page .shop-by-language-card:hover img {
   transform: scale(1.04);
 }
 
 /* ========================================
-   LAPTOP RESPONSIVE
+   4. BOOKS CONTENT SECTIONS
 ======================================== */
+
+/* Kids Faves - move the image slider only */
+
+.books-page .kids-faves-section .top-deals__slider {
+  position: relative;
+  top: -16px;
+  left: -12px;
+}
+
+/* Hot Off The Press */
+
+.books-page .hot-off-the-press {
+  margin-top: -20px;
+}
+
+.books-page .hot-off-the-press .top-deals__slider {
+  position: relative;
+  top: -16px;
+  left: -12px;
+}
+
+/* For All Degrees */
+
+.books-page .for-all-degrees .top-deals__slider {
+  position: relative;
+  top: -16px;
+  left: -12px;
+}
+
+/* ========================================
+   5. RESPONSIVE DESIGN
+   Keep all breakpoints together at the bottom
+======================================== */
+
+/* Laptop */
 
 @media (max-width: 1200px) {
   .books-page .shop-by-language-grid {
@@ -96,18 +135,13 @@
     gap: 10px;
   }
 
-  .books-page .shop-by-language-card {
-    border-radius: 15px;
-  }
-
+  .books-page .shop-by-language-card,
   .books-page .shop-by-language-card img {
     border-radius: 15px;
   }
 }
 
-/* ========================================
-   TABLET RESPONSIVE
-======================================== */
+/* Tablet */
 
 @media (max-width: 900px) {
   .books-page .shop-by-language {
@@ -122,15 +156,18 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 14px;
   }
+}
 
-  .books-page .shop-by-language-card {
-    aspect-ratio: 0.88;
+/* Small tablet and mobile */
+
+@media (max-width: 768px) {
+  .books-page .promo-slider {
+    width: calc(100% - 24px);
+    margin: 14px auto 20px;
   }
 }
 
-/* ========================================
-   MOBILE RESPONSIVE
-======================================== */
+/* Mobile */
 
 @media (max-width: 600px) {
   .books-page .shop-by-language {
@@ -139,8 +176,8 @@
   }
 
   .books-page .shop-by-language h2 {
-    font-size: 21px;
     margin-bottom: 14px;
+    font-size: 21px;
   }
 
   .books-page .shop-by-language-grid {
@@ -148,26 +185,13 @@
     gap: 12px;
   }
 
-  .books-page .shop-by-language-card {
-    border-radius: 14px;
-  }
-
+  .books-page .shop-by-language-card,
   .books-page .shop-by-language-card img {
     border-radius: 14px;
   }
 }
 
-
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 768px) {
-  .books-page .promo-slider {
-    width: calc(100% - 24px);
-    margin: 14px auto 20px;
-  }
-}
+/* Small mobile */
 
 @media (max-width: 480px) {
   .books-page .promo-slider {

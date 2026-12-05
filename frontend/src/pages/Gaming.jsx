@@ -76,7 +76,7 @@ export default function Gaming() {
       {/* Slideshow Banners */}
       <PromoSlider
         banners={promoBanners.psSlideShow}
-        className="for-you-promo-slider"
+        className="gaming-promo-slider"
       />
 
       <img
@@ -88,7 +88,7 @@ export default function Gaming() {
       {/* Slideshow Banners */}
       <PromoSlider
         banners={promoBanners.gamingSlideshow}
-        className="for-you-promo-slider"
+        className="gaming-promo-slider"
       />
 
       <MobilesDeals
@@ -132,13 +132,7 @@ export default function Gaming() {
 
       <MobilesDeals
         products={mobilesDeals.dropZoneBestLootDeals}
-        className="mid-range-deals"
-      />
-
-      <img
-        src={AllNewController}
-        alt="Shop By Price"
-        className="drop-zone-banner"
+        className="drop-zone-best-deals"
       />
 
       <TopDeals
@@ -149,10 +143,18 @@ export default function Gaming() {
       <TopDeals
         title="Power up - Charging Station"
         products={topDeals.powerUpChargingStation}
+        className="gaming-power-up-charging"
       />
       <TopDeals
         title="Mobile Arsenal Accessories"
         products={topDeals.mobileArsenalAccessories}
+        className="mobile-arsenal-accessories"
+      />
+
+      <img
+        src={AllNewController}
+        alt="Shop By Price"
+        className="drop-zone-banner"
       />
 
       <img

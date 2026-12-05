@@ -1,5 +1,10 @@
 /* ========================================
    NAMMACART - BEAUTY PAGE
+   Organized and consolidated stylesheet
+======================================== */
+
+/* ========================================
+   1. PAGE FOUNDATION
 ======================================== */
 
 .beauty-page {
@@ -11,7 +16,7 @@
 }
 
 /* ========================================
-   BEAUTY PROMOTIONAL SLIDESHOW
+   2. PROMOTIONAL SLIDESHOW & MAIN BANNER
 ======================================== */
 
 .beauty-page .promo-slider {
@@ -32,7 +37,10 @@
   object-fit: contain;
 }
 
-/* Premium Bestsellers Section */
+/* ========================================
+   3. PREMIUM BESTSELLERS
+======================================== */
+
 .premium-bestsellers-section {
   width: 730px;
   max-width: 100%;
@@ -41,15 +49,13 @@
   box-sizing: border-box;
 }
 
-/* Section Title */
 .premium-bestsellers-title {
   margin: 10px 0 16px;
+  color: #212121;
   font-size: 24px;
   font-weight: 700;
-  color: #212121;
 }
 
-/* Products Grid */
 .premium-bestsellers-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -58,7 +64,6 @@
   width: 100%;
 }
 
-/* Product Card */
 .premium-bestsellers-card {
   display: block;
   min-width: 0;
@@ -67,7 +72,6 @@
   text-decoration: none;
 }
 
-/* Product Image */
 .premium-bestsellers-image {
   display: block;
   width: 100%;
@@ -76,54 +80,30 @@
   transition: transform 0.25s ease;
 }
 
-/* Hover Effect */
 .premium-bestsellers-card:hover .premium-bestsellers-image {
   transform: scale(1.02);
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-  .premium-bestsellers-section {
-    max-width: 100%;
-    padding: 0 12px;
-  }
+/* ========================================
+   4. BIG BEAUTY BRANDS
+======================================== */
 
-  .premium-bestsellers-title {
-    font-size: 18px;
-    margin: 14px 0 12px;
-  }
-
-  .premium-bestsellers-grid {
-    gap: 12px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-  .premium-bestsellers-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-}
-/* Big Beauty Brands Section */
 .big-beauty-brands-section {
   width: 730px;
   max-width: 100%;
   margin: 24px 0 24px max(0px, calc((100% - 1300px) / 2));
-  padding: 0px 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
-/* Section Title */
 .big-beauty-brands-title {
-  font-size: 24px;
-  font-weight: 700;
-  color: #212121;
   margin: 20px 0 16px;
   padding: 0;
+  color: #212121;
+  font-size: 24px;
+  font-weight: 700;
 }
 
-/* Brands Grid */
 .big-beauty-brands-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -131,7 +111,6 @@
   width: 100%;
 }
 
-/* Individual Brand Card */
 .big-beauty-brands-card {
   display: block;
   width: 100%;
@@ -141,7 +120,6 @@
   text-decoration: none;
 }
 
-/* Brand Image */
 .big-beauty-brands-image {
   display: block;
   width: 100%;
@@ -151,62 +129,30 @@
   transition: transform 0.3s ease;
 }
 
-/* Hover Effect */
 .big-beauty-brands-card:hover .big-beauty-brands-image {
   transform: scale(1.02);
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-  .big-beauty-brands-section {
-    width: 100%;
-    max-width: 730px;
-    margin: 24px auto;
-    padding: 10px 12px;
-  }
+/* ========================================
+   5. BUDGET BUYS
+======================================== */
 
-  .big-beauty-brands-title {
-    font-size: 18px;
-  }
-
-  .big-beauty-brands-grid {
-    gap: 12px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-  .big-beauty-brands-section {
-    padding: 8px 12px;
-  }
-
-  .big-beauty-brands-grid {
-    gap: 10px;
-  }
-
-  .big-beauty-brands-title {
-    font-size: 15px;
-  }
-}
-/* Budget Buys Section */
 .budget-buys-section {
   width: 730px;
   max-width: 100%;
   margin: 24px 0 24px max(0px, calc((100% - 1300px) / 2));
-  padding: 0px 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
-/* Section Title */
 .budget-buys-title {
-  font-size: 24px;
-  font-weight: 700;
-  color: #212121;
   margin: 20px 0 16px;
   padding: 0;
+  color: #212121;
+  font-size: 24px;
+  font-weight: 700;
 }
 
-/* Budget Buys Grid */
 .budget-buys-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -214,7 +160,6 @@
   width: 100%;
 }
 
-/* Individual Card */
 .budget-buys-card {
   display: block;
   width: 100%;
@@ -224,7 +169,6 @@
   text-decoration: none;
 }
 
-/* Budget Buys Image */
 .budget-buys-image {
   display: block;
   width: 100%;
@@ -234,67 +178,31 @@
   transition: transform 0.3s ease;
 }
 
-/* Hover Effect */
 .budget-buys-card:hover .budget-buys-image {
   transform: scale(1.02);
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-  .budget-buys-section {
-    width: 100%;
-    max-width: 730px;
-    margin: 24px auto;
-    padding: 10px 12px;
-  }
-
-  .budget-buys-title {
-    font-size: 18px;
-  }
-
-  .budget-buys-grid {
-    gap: 12px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-  .budget-buys-section {
-    padding: 8px 12px;
-  }
-
-  .budget-buys-grid {
-    gap: 10px;
-  }
-
-  .budget-buys-title {
-    font-size: 14px;
-  }
-}
-
 /* ========================================
-   SHOP BY BUDGET SECTION
+   6. SHOP BY BUDGET
 ======================================== */
 
 .shop-by-budget-section {
   width: 100%;
   max-width: 1300px;
   margin: 0 auto;
-  padding: 40px 0px;
+  padding: 40px 0;
   box-sizing: border-box;
 }
 
-/* Section Title */
 .shop-by-budget-title {
+  margin: 0 0 14px;
+  color: #212121;
   font-size: 24px;
   font-weight: 700;
-  color: #212121;
   line-height: 1.4;
-  margin: 0 0 14px;
   text-align: left;
 }
 
-/* Cards Grid */
 .shop-by-budget-grid {
   display: grid;
   grid-template-columns: repeat(3, 226px);
@@ -304,7 +212,6 @@
   width: 100%;
 }
 
-/* Individual Card */
 .shop-by-budget-card {
   display: block;
   width: 226px;
@@ -316,7 +223,6 @@
   box-sizing: border-box;
 }
 
-/* Card Image */
 .shop-by-budget-card img {
   display: block;
   width: 100%;
@@ -325,15 +231,98 @@
   border-radius: inherit;
 }
 
-/* Hover Effect */
 .shop-by-budget-card:hover {
   transform: translateY(-2px);
   transition: transform 0.2s ease;
 }
 
 /* ========================================
-   RESPONSIVE LAYOUT
+   7. BEAUTY BUDGET COMBOS
 ======================================== */
+
+.beauty-budget-combos {
+  width: 100%;
+  max-width: 1300px;
+  margin: 20px auto;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Top banner */
+
+.beauty-budget-top-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+}
+
+/* Six-image grid */
+
+.beauty-budget-combos-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  justify-items: stretch;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 30px 12px;
+  background-color: #e43135;
+  box-sizing: border-box;
+}
+
+/* Image cards */
+
+.beauty-budget-combo-link {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  line-height: 0;
+  box-sizing: border-box;
+}
+
+/* Promotional images */
+
+.beauty-budget-combo-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.25s ease;
+}
+
+.beauty-budget-combo-link:hover .beauty-budget-combo-image {
+  transform: scale(1.1);
+}
+
+/* Bottom banner */
+
+.beauty-budget-bottom-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  transform: translateY(-36px);
+  object-fit: contain;
+}
+
+/* ========================================
+   8. RESPONSIVE DESIGN
+   All breakpoints grouped at the bottom
+======================================== */
+
+/* Tablet: 800px and below */
 
 @media (max-width: 800px) {
   .shop-by-budget-grid {
@@ -347,6 +336,70 @@
     aspect-ratio: 226 / 241;
   }
 }
+
+/* Tablet: 768px and below */
+
+@media (max-width: 768px) {
+  .premium-bestsellers-section {
+    max-width: 100%;
+    padding: 0 12px;
+  }
+
+  .premium-bestsellers-title {
+    margin: 14px 0 12px;
+    font-size: 18px;
+  }
+
+  .premium-bestsellers-grid {
+    gap: 12px;
+  }
+
+  .big-beauty-brands-section {
+    width: 100%;
+    max-width: 730px;
+    margin: 24px auto;
+    padding: 10px 12px;
+  }
+
+  .big-beauty-brands-title {
+    font-size: 18px;
+  }
+
+  .big-beauty-brands-grid {
+    gap: 12px;
+  }
+
+  .budget-buys-section {
+    width: 100%;
+    max-width: 730px;
+    margin: 24px auto;
+    padding: 10px 12px;
+  }
+
+  .budget-buys-title {
+    font-size: 18px;
+  }
+
+  .budget-buys-grid {
+    gap: 12px;
+  }
+
+  .beauty-budget-combos-grid {
+    gap: 5px;
+    padding: 12px 8px;
+  }
+
+  .beauty-budget-combo-link {
+    border-radius: 6px;
+  }
+
+  .beauty-page .promo-slider {
+    width: calc(100% - 24px);
+    margin: 14px auto 20px;
+  }
+}
+
+/* Mobile: 520px and below */
 
 @media (max-width: 520px) {
   .shop-by-budget-section {
@@ -363,122 +416,38 @@
   }
 }
 
-/* ========================================
-   BEAUTY BUDGET COMBOS SECTION
-======================================== */
-
-.beauty-budget-combos {
-  width: 100%;
-  max-width: 1300px;
-  margin: 20px auto;
-  padding: 0;
-  overflow: hidden;
-  box-sizing: border-box;
-}
-
-/* ========================================
-   TOP BANNER
-======================================== */
-
-.beauty-budget-top-banner {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0;
-  padding: 0;
-  object-fit: contain;
-}
-
-/* ========================================
-   SIX IMAGES - LARGER, SINGLE ROW
-======================================== */
-
-.beauty-budget-combos-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  align-items: start;
-  justify-items: stretch;
-
-  gap: 8px;
-  width: 100%;
-  margin: 0;
-  padding: 30px 12px;
-
-  box-sizing: border-box;
-  background-color: #e43135;
-}
-
-/* ========================================
-   IMAGE CARD
-======================================== */
-
-.beauty-budget-combo-link {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-
-  overflow: hidden;
-  border-radius: 12px;
-  line-height: 0;
-  box-sizing: border-box;
-}
-
-/* ========================================
-   PROMOTIONAL IMAGE
-======================================== */
-
-.beauty-budget-combo-image {
-  display: block;
-  width: 100%;
-  height: auto;
-
-  margin: 0;
-  padding: 0;
-  object-fit: contain;
-  object-position: center;
-  transition: transform 0.25s ease;
-}
-
-/* Hover Effect */
-.beauty-budget-combo-link:hover .beauty-budget-combo-image {
-  transform: scale(1.10);
-}
-
-/* ========================================
-   BOTTOM BANNER
-======================================== */
-
-.beauty-budget-bottom-banner {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0;
-  transform: translateY(-36px);
-  object-fit: contain;
-}
-
-/* ========================================
-   TABLET
-======================================== */
-
-@media (max-width: 768px) {
-  .beauty-budget-combos-grid {
-    gap: 5px;
-    padding: 12px 8px;
-  }
-
-  .beauty-budget-combo-link {
-    border-radius: 6px;
-  }
-}
-
-/* ========================================
-   MOBILE - KEEP SIX IN ONE ROW
-======================================== */
+/* Mobile: 480px and below */
 
 @media (max-width: 480px) {
+  .premium-bestsellers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .big-beauty-brands-section {
+    padding: 8px 12px;
+  }
+
+  .big-beauty-brands-grid {
+    gap: 10px;
+  }
+
+  .big-beauty-brands-title {
+    font-size: 15px;
+  }
+
+  .budget-buys-section {
+    padding: 8px 12px;
+  }
+
+  .budget-buys-grid {
+    gap: 10px;
+  }
+
+  .budget-buys-title {
+    font-size: 14px;
+  }
+
   .beauty-budget-combos-grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 3px;
@@ -488,20 +457,7 @@
   .beauty-budget-combo-link {
     border-radius: 4px;
   }
-}
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 768px) {
-  .beauty-page .promo-slider {
-    width: calc(100% - 24px);
-    margin: 14px auto 20px;
-  }
-}
-
-@media (max-width: 480px) {
   .beauty-page .promo-slider {
     width: calc(100% - 20px);
     margin: 10px auto 16px;

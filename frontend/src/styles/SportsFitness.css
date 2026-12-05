@@ -1,8 +1,17 @@
-/* ========================================
-   NAMMACART - SPORTS & FITNESS PAGE
-======================================== */
+/* ==========================================================================
+   NAMMACART — SPORTS & FITNESS PAGE
+   Organized production stylesheet
+   Order: Foundations → Page sections → Responsive overrides
+   ========================================================================== */
+
+/* ==========================================================================
+   01. FOUNDATIONS
+   ========================================================================== */
 
 .sport-fitness-page {
+  --sport-fitness-content-width: 1300px;
+  --sport-fitness-transition: 0.25s ease;
+
   width: 100%;
   min-width: 0;
   margin: 0 auto;
@@ -10,22 +19,49 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   SPORTS & FITNESS PROMOTIONAL SLIDESHOW
-======================================== */
-
-.sport-fitness-page .promo-slider {
-  width: calc(100% - 40px);
-  max-width: 1300px;
-  min-width: 0;
-  margin: 18px auto 24px;
+.sport-fitness-page *,
+.sport-fitness-page *::before,
+.sport-fitness-page *::after {
   box-sizing: border-box;
 }
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
+.sport-fitness-page img {
+  max-width: 100%;
+}
 
+/* ==========================================================================
+   02. PROMOTIONAL SLIDESHOW
+   ========================================================================== */
+
+.sport-fitness-page .promo-slider {
+  width: calc(100% - 40px);
+  max-width: var(--sport-fitness-content-width);
+  min-width: 0;
+  margin: 18px auto 24px;
+}
+
+/* ==========================================================================
+   03. GRAND BRAND DHAMAKA
+   ========================================================================== */
+
+.grand-brand-dhamaka {
+  padding-top: 90px;
+}
+
+/* ==========================================================================
+   04. FESTIVE PREMIUM PICKS
+   ========================================================================== */
+
+.festive-premium-picks {
+  padding-top: 70px;
+}
+
+/* ==========================================================================
+   05. RESPONSIVE OVERRIDES
+   Keep all breakpoint-specific rules in this final section.
+   ========================================================================== */
+
+/* Tablets and mobile devices. */
 @media (max-width: 768px) {
   .sport-fitness-page .promo-slider {
     width: calc(100% - 24px);
@@ -33,6 +69,7 @@
   }
 }
 
+/* Narrow phones. */
 @media (max-width: 480px) {
   .sport-fitness-page .promo-slider {
     width: calc(100% - 20px);

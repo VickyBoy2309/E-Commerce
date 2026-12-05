@@ -1,4 +1,7 @@
-/* Shop Your Vibe Section */
+/* ========================================
+   1. GENERAL SECTION STYLES
+======================================== */
+
 .shop-your-vibe {
   width: calc(100% - 40px);
   max-width: 1300px;
@@ -8,7 +11,10 @@
   font-family: inherit;
 }
 
-/* Section Title */
+/* ========================================
+   2. SECTION TITLE
+======================================== */
+
 .shop-your-vibe-title {
   margin: 20px 10px 10px;
   padding: 0;
@@ -18,14 +24,21 @@
   color: #111;
 }
 
-/* Slider Viewport */
+/* ========================================
+   3. SLIDER VIEWPORT
+======================================== */
+
 .shop-your-vibe-viewport {
   position: relative;
-  width: 100%;
+  width: calc(100% + 12px);
+  margin-left: -12px;
   overflow: hidden;
 }
 
-/* Horizontal Track */
+/* ========================================
+   4. HORIZONTAL TRACK
+======================================== */
+
 .shop-your-vibe-track {
   display: flex;
   align-items: stretch;
@@ -39,11 +52,15 @@
 }
 
 /* Hide Scrollbar */
+
 .shop-your-vibe-track::-webkit-scrollbar {
   display: none;
 }
 
-/* Individual Card */
+/* ========================================
+   5. INDIVIDUAL CARDS
+======================================== */
+
 .shop-your-vibe-card {
   flex: 0 0 268px;
   width: 268px;
@@ -52,7 +69,10 @@
   border-radius: 23px;
 }
 
-/* Card Image */
+/* ========================================
+   6. CARD IMAGES
+======================================== */
+
 .shop-your-vibe-image {
   display: block;
   width: 100%;
@@ -61,7 +81,10 @@
   object-fit: fill;
 }
 
-/* Next Arrow */
+/* ========================================
+   7. NEXT ARROW
+======================================== */
+
 .shop-your-vibe-next {
   position: absolute;
   top: 50%;
@@ -82,7 +105,12 @@
   transform: translateY(-50%);
 }
 
-/* Responsive Layout */
+/* ========================================
+   8. RESPONSIVE DESIGN
+======================================== */
+
+/* Tablet and Mobile */
+
 @media (max-width: 768px) {
   .shop-your-vibe {
     width: calc(100% - 24px);

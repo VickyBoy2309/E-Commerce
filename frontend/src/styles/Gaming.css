@@ -1,6 +1,11 @@
-/* ========================================
+/* =========================================================
    NAMMACART - GAMING PAGE
-======================================== */
+   Organized and consolidated stylesheet
+========================================================= */
+
+/* =========================================================
+   1. PAGE FOUNDATION
+========================================================= */
 
 .gaming-page {
   width: 100%;
@@ -10,9 +15,9 @@
   box-sizing: border-box;
 }
 
-/* ========================================
-   GAMING PROMOTIONAL SLIDESHOW
-======================================== */
+/* =========================================================
+   2. PROMOTIONAL SLIDESHOW & BANNERS
+========================================================= */
 
 .gaming-page .promo-slider {
   width: calc(100% - 40px);
@@ -22,7 +27,6 @@
   box-sizing: border-box;
 }
 
-/* BBD Celebrity Banner */
 .BBD-celeb-banner {
   display: block;
   width: 100%;
@@ -33,90 +37,62 @@
   box-sizing: border-box;
 }
 
-.gaming-page .mid-range-deals img {
-  border-radius: 12px;
-}
-
-/* ========================================
-   NAMMACART - GAMING ZONE SECTION
-======================================== */
+/* =========================================================
+   3. GAMING ZONE
+========================================================= */
 
 .gaming-zone-section {
   width: calc(100% - 40px);
   max-width: 1300px;
   margin: 35px auto;
-  padding: 0;
+  padding-bottom: 20px;
   box-sizing: border-box;
 }
-
-/* ========================================
-   SECTION TITLE
-======================================== */
 
 .gaming-zone-title {
   margin: 0 0 20px;
   padding: 0;
-
   color: #111;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: -0.4px;
 }
 
-/* ========================================
-   GAMING ZONE GRID
-======================================== */
-
 .gaming-zone-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-
   width: 100%;
   gap: 16px;
-
   margin: 0;
   padding: 0;
-
   background: transparent;
   box-sizing: border-box;
 }
-
-/* ========================================
-   GAMING ZONE CARDS
-======================================== */
 
 .gaming-zone-link {
   display: block;
   width: 100%;
   min-width: 0;
-
   overflow: hidden;
   border-radius: 14px;
-
   background: transparent;
   text-decoration: none;
-
   transform: translateY(0);
   transition: transform 0.2s ease;
 }
-
-/* ========================================
-   GAMING ZONE IMAGES
-======================================== */
 
 .gaming-zone-image {
   display: block;
   width: 100%;
   height: auto;
-
   object-fit: contain;
   border-radius: 45px;
 }
 
-/* ========================================
-   GAMING - SHOP BY PRICE SECTION
-======================================== */
+/* =========================================================
+   4. GAMING - SHOP BY PRICE
+========================================================= */
 
 .gaming-shop-by-price-section {
   width: calc(100% - 40px);
@@ -125,10 +101,6 @@
   padding: 0;
   box-sizing: border-box;
 }
-
-/* ========================================
-   TOP BANNER
-======================================== */
 
 .gaming-shop-by-price-banner {
   width: 100%;
@@ -145,64 +117,42 @@
   border-radius: 10px;
 }
 
-/* ========================================
-   PRICE CARDS GRID
-======================================== */
-
 .gaming-shop-by-price-grid {
   display: grid;
-
-  /* Three centered cards per row */
   grid-template-columns: repeat(3, minmax(0, 220px));
-
   justify-content: center;
   align-items: start;
-
   width: 100%;
   max-width: 100%;
   margin: 0 auto;
   padding: 0;
-
   gap: 24px;
   box-sizing: border-box;
 }
-
-/* ========================================
-   INDIVIDUAL PRICE CARDS
-======================================== */
 
 .gaming-shop-by-price-card {
   display: block;
   width: 100%;
   min-width: 0;
-
   overflow: hidden;
   border-radius: 12px;
-
   text-decoration: none;
   transition: transform 0.2s ease;
 }
-
-/* Card Images */
 
 .gaming-shop-by-price-card img {
   display: block;
   width: 100%;
   height: auto;
-
   object-fit: contain;
   border-radius: 12px;
 }
 
-/* Hover Effect */
+/* =========================================================
+   5. GAMING - DROP ZONE BANNERS & BEST DEALS
+========================================================= */
 
-.gaming-shop-by-price-card:hover {
-  transform: translateY(-2px);
-}
-
-/* ========================================
-   GAMING - DROP ZONE BEST LOOT DEALS
-======================================== */
+/* Main Drop Zone banner */
 
 .gaming-page .drop-zone-banner {
   width: calc(100% - 40px);
@@ -221,33 +171,112 @@
   object-fit: contain;
 }
 
-/* ========================================
-   TABLET RESPONSIVE
-======================================== */
+/* Drop Zone Best Deals */
+
+.gaming-page .drop-zone-best-deals {
+  width: 100%;
+  max-width: 1300px;
+  height: auto;
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: visible !important;
+}
+
+.gaming-page .drop-zone-best-deals img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 40px;
+  position: relative;
+  z-index: 1;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* =========================================================
+   6. GAMING - POWER UP CHARGING STATION
+========================================================= */
+
+.gaming-page .mid-range-deals img {
+  border-radius: 12px;
+}
+
+.gaming-power-up-charging {
+  margin-top: 0;
+}
+
+.gaming-power-up-charging .top-deals__slider {
+  width: calc(100% + 40px);
+  margin-left: -12px;
+  margin-top: -12px;
+}
+
+.gaming-power-up-charging .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   7. GAMING - MOBILE ARSENAL ACCESSORIES
+========================================================= */
+
+.mobile-arsenal-accessories {
+  margin-top: -50px;
+}
+
+.mobile-arsenal-accessories .top-deals__slider {
+  width: 100%;
+  margin-left: -12px;
+  margin-top: -12px;
+}
+
+.mobile-arsenal-accessories .top-deals__track {
+  gap: 12px;
+}
+
+/* =========================================================
+   8. INTERACTIVE EFFECTS
+========================================================= */
+
+.gaming-shop-by-price-card:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   9. RESPONSIVE DESIGN
+   All breakpoints are grouped below
+========================================================= */
+
+/* Large desktop: 1440px and above */
+
+@media (min-width: 1440px) {
+  .gaming-zone-section,
+  .gaming-page .gaming-zone-section {
+    max-width: 1300px;
+  }
+}
+
+/* Laptop and tablet: 1200px and below */
+
+@media (max-width: 1200px) {
+  .gaming-page .drop-zone-best-deals {
+    width: calc(100% - 40px);
+  }
+
+  .gaming-page .drop-zone-best-deals img {
+    border-radius: 32px;
+  }
+}
+
+/* Tablet: 1024px and below */
 
 @media (max-width: 1024px) {
   .gaming-page .drop-zone-banner {
     width: calc(100% - 30px);
     margin: 20px auto 30px;
   }
-}
 
-/* ========================================
-   MOBILE RESPONSIVE
-======================================== */
-
-@media (max-width: 600px) {
-  .gaming-page .drop-zone-banner {
-    width: calc(100% - 20px);
-    margin: 15px auto 25px;
-  }
-}
-
-/* ========================================
-   TABLET RESPONSIVE
-======================================== */
-
-@media (max-width: 1024px) {
   .gaming-shop-by-price-section {
     width: calc(100% - 30px);
   }
@@ -257,13 +286,53 @@
     max-width: 750px;
     gap: 18px;
   }
+
+  .gaming-zone-section {
+    width: calc(100% - 30px);
+    margin: 28px auto;
+  }
+
+  .gaming-zone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .gaming-zone-title,
+  .gaming-page .gaming-zone-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .gaming-page .gaming-zone-section {
+    width: calc(100% - 30px);
+  }
 }
 
-/* ========================================
-   MOBILE RESPONSIVE
-======================================== */
+/* Tablet and mobile: 768px and below */
+
+@media (max-width: 768px) {
+  .gaming-page .drop-zone-best-deals {
+    width: calc(100% - 24px);
+  }
+
+  .gaming-page .drop-zone-best-deals img {
+    border-radius: 24px;
+  }
+
+  .gaming-page .promo-slider {
+    width: calc(100% - 24px);
+    margin: 14px auto 20px;
+  }
+}
+
+/* Mobile: 600px and below */
 
 @media (max-width: 600px) {
+  .gaming-page .drop-zone-banner {
+    width: calc(100% - 20px);
+    margin: 15px auto 25px;
+  }
+
   .gaming-shop-by-price-section {
     width: calc(100% - 24px);
     margin: 24px auto;
@@ -290,65 +359,9 @@
   .gaming-shop-by-price-card img {
     border-radius: 9px;
   }
-}
 
-/* ========================================
-   SMALL MOBILE
-======================================== */
-
-@media (max-width: 380px) {
-  .gaming-shop-by-price-grid {
-    gap: 9px;
-  }
-}
-
-/* ========================================
-   HOVER EFFECT
-======================================== */
-
-@media (hover: hover) {
-  .gaming-zone-link:hover {
-    transform: translateY(-4px);
-  }
-}
-
-/* ========================================
-   LARGE DESKTOP
-======================================== */
-
-@media (min-width: 1440px) {
-  .gaming-zone-section {
-    max-width: 1300px;
-  }
-}
-
-/* ========================================
-   TABLET
-======================================== */
-
-@media (max-width: 1024px) {
-  .gaming-zone-section {
-    width: calc(100% - 30px);
-    margin: 28px auto;
-  }
-
-  .gaming-zone-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-  }
-
-  .gaming-zone-title {
-    font-size: 24px;
-    margin-bottom: 16px;
-  }
-}
-
-/* ========================================
-   MOBILE
-======================================== */
-
-@media (max-width: 600px) {
-  .gaming-zone-section {
+  .gaming-zone-section,
+  .gaming-page .gaming-zone-section {
     width: calc(100% - 20px);
     margin: 22px auto;
   }
@@ -358,7 +371,8 @@
     gap: 10px;
   }
 
-  .gaming-zone-title {
+  .gaming-zone-title,
+  .gaming-page .gaming-zone-title {
     font-size: 21px;
     margin-bottom: 14px;
   }
@@ -367,77 +381,42 @@
   .gaming-zone-image {
     border-radius: 10px;
   }
-}
-
-/* ========================================
-   LARGE DESKTOP
-======================================== */
-
-@media (min-width: 1440px) {
-  .gaming-page .gaming-zone-section {
-    max-width: 1300px;
-  }
-}
-
-/* ========================================
-   TABLET
-======================================== */
-
-@media (max-width: 1024px) {
-  .gaming-page .gaming-zone-section {
-    width: calc(100% - 30px);
-  }
-
-  .gaming-page .gaming-zone-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 14px;
-  }
-
-  .gaming-page .gaming-zone-title {
-    font-size: 24px;
-    margin-bottom: 16px;
-  }
-}
-
-/* ========================================
-   MOBILE
-======================================== */
-
-@media (max-width: 600px) {
-  .gaming-page .gaming-zone-section {
-    width: calc(100% - 20px);
-    margin: 22px auto;
-  }
-
-  .gaming-page .gaming-zone-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 10px;
-  }
-
-  .gaming-page .gaming-zone-title {
-    font-size: 21px;
-    margin-bottom: 14px;
-  }
 
   .gaming-page .gaming-zone-grid .beauty-budget-combo-link,
   .gaming-page .gaming-zone-grid .beauty-budget-combo-image {
     border-radius: 9px;
   }
 }
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
 
-@media (max-width: 768px) {
-  .gaming-page .promo-slider {
-    width: calc(100% - 24px);
-    margin: 14px auto 20px;
-  }
-}
+/* Small mobile: 480px and below */
 
 @media (max-width: 480px) {
+  .gaming-page .drop-zone-best-deals {
+    width: calc(100% - 20px);
+  }
+
+  .gaming-page .drop-zone-best-deals img {
+    border-radius: 16px;
+  }
+
   .gaming-page .promo-slider {
     width: calc(100% - 20px);
     margin: 10px auto 16px;
+  }
+}
+
+/* Extra small mobile: 380px and below */
+
+@media (max-width: 380px) {
+  .gaming-shop-by-price-grid {
+    gap: 9px;
+  }
+}
+
+/* Hover effects only on hover-capable devices */
+
+@media (hover: hover) {
+  .gaming-zone-link:hover {
+    transform: translateY(-4px);
   }
 }

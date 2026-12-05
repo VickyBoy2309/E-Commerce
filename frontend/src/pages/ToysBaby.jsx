@@ -51,7 +51,7 @@ export default function ToysBaby() {
 
       {/* Tech Top Deals Section */}
       <TopDeals
-        title="Top Deals on Tech"
+        title="Dazzling Mega Deal"
         products={topDeals.dazzlingMegaDeals}
         backgroundImage={dazzlingBackgroundBanner}
         className="top-deals-tech"
@@ -59,7 +59,7 @@ export default function ToysBaby() {
 
       {/* Premium Bestsellers */}
       <section className="premium-bestsellers-section">
-        <h2 className="premium-bestsellers-title">Premium Bestsellers</h2>
+        <h2 className="premium-bestsellers-title">Shop By Age</h2>
 
         <div className="premium-bestsellers-grid">
           {preBestSell.shopByAge.map((item) => (
@@ -81,7 +81,7 @@ export default function ToysBaby() {
 
       {/* Tech Top Deals Section */}
       <TopDeals
-        title="Top Deals on Tech"
+        title="Mega Price Drop"
         products={topDeals.megaPriceDropOnBrands}
         backgroundImage={priceDropBackgroundBanner}
         className="top-deals-tech"
@@ -90,12 +90,12 @@ export default function ToysBaby() {
       <MobilesDeals
         title="Gifts For Your Siblings"
         products={mobilesDeals.giftsForYourSibling}
-        className="appliances-price-drop"
+        className="gift-for-your-siblings"
       />
       <MobilesDeals
         title="Save On Pop Culture Picks"
         products={mobilesDeals.saveOnPopCulturePicks}
-        className="appliances-price-drop"
+        className="save-on-pop-culture"
       />
 
       <section className="beauty-budget-combos">
@@ -134,12 +134,15 @@ export default function ToysBaby() {
       </section>
 
       {/* Featured Brands */}
-      <FeaturedBrands brands={featuredBrands.toysBabys} />
+      <FeaturedBrands
+        brands={featuredBrands.toysBabys}
+        className="toysbaby-featured-brands"
+      />
 
       <MobilesDeals
         title="Special For The Celebration"
         products={mobilesDeals.specialForTheCelebration}
-        className="appliances-price-drop"
+        className="special-for-the-celebration"
       />
 
       <section className="best-budget-wonders-section">
@@ -166,9 +169,9 @@ export default function ToysBaby() {
       />
 
       <MobilesDeals
-        title="Save On Pop Culture Picks"
+        title="Winter Winners"
         products={mobilesDeals.winterWinners}
-        className="appliances-price-drop"
+        className="save-on-pop-culture-picks"
       />
     </main>
   );
